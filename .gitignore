@@ -1,0 +1,26 @@
+node_modules
+.next
+out
+.env*.local
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Vercel local configuration
+.vercel
+
+# Local debug logs
+npm-debug.log*
+yarn-debug.log*
+
+# Old project backups and duplicate archives
+/backup-before-editorial-redesign/
+/backup-before-final-burgundy-theme/
+/backup-before-pure-white-black/
+/ananthagiri-source.zip
+/website-source.txt

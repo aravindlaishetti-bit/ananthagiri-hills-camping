@@ -1,14 +1,17 @@
-﻿import { Star } from "lucide-react";
+﻿import { ArrowUpRight, Star } from "lucide-react";
 import { guestReviews } from "@/data/camper-stories";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-function GoogleMark() {
+const GOOGLE_MAPS_LISTING_URL =
+  "https://www.google.com/maps/place/Ananthagiri+Hills+Camping/@17.2765476,77.8601778,17z/data=!3m1!4b1!4m9!3m8!1s0x3bc961902e727b6f:0x1d25c59f9c5c9c54!5m2!4m1!1i2!8m2!3d17.2765476!4d77.8601778!16s%2Fg%2F11w4ddtw__?entry=ttu";
+
+function GoogleMark({ className = "h-4 w-4" }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 24 24"
       aria-hidden="true"
-      className="h-4 w-4 shrink-0"
+      className={`${className} shrink-0`}
       focusable="false"
     >
       <path
@@ -43,13 +46,13 @@ function StarRating({ rating }: { rating?: number }) {
         <Star
           key={index}
           className={`h-4 w-4 ${
-            hasRating && index < rating ? "fill-current" : "fill-transparent text-[#171717]/15"
+            hasRating && index < rating ? "fill-current" : "fill-transparent text-[#650B12]/15"
           }`}
           aria-hidden="true"
         />
       ))}
       {!hasRating ? (
-        <span className="ml-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#171717]/40">
+        <span className="ml-2 text-[10px] font-medium uppercase tracking-[0.12em] text-[#650B12]/45">
           Rating not shown
         </span>
       ) : null}
@@ -66,6 +69,12 @@ function getInitials(name: string) {
     .join("");
 }
 
+function sourceLabel(source: string) {
+  if (/google/i.test(source)) return "Google review";
+  if (/facebook/i.test(source)) return "Facebook feedback";
+  return source;
+}
+
 export function GuestReviews() {
   const ratings = guestReviews
     .map((review) => review.rating)
@@ -77,39 +86,58 @@ export function GuestReviews() {
   const hasReviews = guestReviews.length > 0;
 
   return (
-    <section id="guest-reviews" className="section-pad overflow-hidden bg-white text-[#171717]">
+    <section id="guest-reviews" className="section-pad overflow-hidden bg-[#FAF8F4] text-[#650B12]">
       <div className="container-page">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-end">
           <SectionHeading
-            eyebrow="Google Reviews"
+            eyebrow="Guest feedback"
             title="Loved by Our Guests"
-            description="Real experiences and memories from our guests."
+            description="Real experiences and memories shared by our guests."
           />
 
-          <div className="border border-[#171717]/10 bg-[#FAFAF8] p-5 sm:p-6 lg:min-w-[280px]">
+          <div className="border border-[#650B12]/12 bg-[#F6E2CD]/35 p-5 sm:p-6">
             <div className="flex items-center gap-2">
               <GoogleMark />
-              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#171717]/55">
-                Google Reviews
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#650B12]/65">
+                Guest reviews
               </p>
             </div>
 
             <div className="mt-4 flex items-end gap-3">
-              <p className="font-display text-4xl leading-none text-[#171717]">
+              <p className="font-display text-4xl leading-none text-[#650B12]">
                 {averageRating ?? "—"}
               </p>
               <div className="pb-1">
                 <StarRating rating={averageRating ? Math.round(Number(averageRating)) : undefined} />
-                <p className="mt-2 text-xs leading-5 text-[#171717]/60">
+                <p className="mt-2 text-xs leading-5 text-[#650B12]/70">
                   {hasReviews
-                    ? `Based on ${guestReviews.length} published guest ${guestReviews.length === 1 ? "review" : "reviews"}${ratings.length !== guestReviews.length ? " (ratings shown where verified)" : ""}`
-                    : "Verified Google reviews will appear here"}
+                    ? `${guestReviews.length} published guest ${guestReviews.length === 1 ? "review" : "reviews"}${ratings.length !== guestReviews.length ? " (ratings shown where verified)" : ""}`
+                    : "Verified guest reviews will appear here"}
                 </p>
               </div>
             </div>
 
-            <p className="mt-5 text-[11px] leading-6 text-[#171717]/50">
-              Direct Google review link can be added when a verified URL is available.
+            <p className="mt-5 text-sm leading-7 text-[#650B12]/72">
+              Visited Ananthagirihills Amazing Camping? Share your genuine experience on Google Maps to help other
+              campers plan their trip.
+            </p>
+
+            <a
+              href={GOOGLE_MAPS_LISTING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Write a Google review for Ananthagirihills Amazing Camping on Google Maps (opens in a new tab)"
+              className="mt-5 inline-flex min-h-12 w-full items-center justify-center gap-3 border border-[#650B12] bg-[#650B12] px-5 py-3 text-sm font-semibold text-[#FAF8F4] transition-colors hover:bg-[#4f090f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#650B12] sm:w-auto"
+            >
+              <span className="grid h-7 w-7 place-items-center rounded-full bg-[#FAF8F4]" aria-hidden="true">
+                <GoogleMark className="h-4 w-4" />
+              </span>
+              <span>Write a Google Review</span>
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+
+            <p className="mt-3 text-[11px] leading-6 text-[#650B12]/55">
+              Opens our Google Maps listing in a new tab. No incentives are offered for reviews.
             </p>
           </div>
         </div>
@@ -118,35 +146,34 @@ export function GuestReviews() {
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {guestReviews.map((review, index) => (
               <Reveal key={review.id} delay={index * 0.06} className="h-full">
-                <article className="flex h-full flex-col border border-[#171717]/10 bg-white p-6 shadow-[0_10px_30px_-24px_rgba(23,23,23,0.35)] transition-transform duration-300 hover:-translate-y-1">
+                <article className="flex h-full flex-col border border-[#650B12]/10 bg-[#FAF8F4] p-6 shadow-[0_10px_30px_-24px_rgba(101,11,18,0.35)] transition-transform duration-300 hover:-translate-y-1">
                   <div className="flex items-start justify-between gap-4">
                     <div className="flex items-center gap-3">
-                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#171717]/10 bg-[#F6F6F3] text-sm font-semibold text-[#171717]">
+                      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#650B12]/12 bg-[#F6E2CD]/55 text-sm font-semibold text-[#650B12]">
                         {getInitials(review.name)}
                       </div>
                       <div>
-                        <h3 className="text-base font-semibold text-[#171717]">{review.name}</h3>
-                        <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-[#171717]/45">
+                        <h3 className="text-base font-semibold text-[#650B12]">{review.name}</h3>
+                        <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-[#650B12]/50">
                           {review.date ?? "Date not available"}
                         </p>
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.14em] text-[#171717]/45">
-                      <GoogleMark />
-                      <span>Google</span>
-                    </div>
+                    <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-[#650B12]/50">
+                      {sourceLabel(review.source)}
+                    </p>
                   </div>
 
                   <div className="mt-5">
                     <StarRating rating={review.rating} />
                   </div>
 
-                  <blockquote className="mt-4 flex-1 text-sm leading-7 text-[#171717]/72">
+                  <blockquote className="mt-4 flex-1 text-sm leading-7 text-[#650B12]/75">
                     “{review.review}”
                   </blockquote>
 
-                  <p className="mt-6 border-t border-[#171717]/10 pt-4 text-[11px] font-medium uppercase tracking-[0.14em] text-[#171717]/45">
+                  <p className="mt-6 border-t border-[#650B12]/10 pt-4 text-[11px] font-medium uppercase tracking-[0.14em] text-[#650B12]/50">
                     {review.source}
                   </p>
                 </article>
@@ -154,23 +181,23 @@ export function GuestReviews() {
             ))}
 
             <Reveal delay={guestReviews.length * 0.06} className="h-full">
-              <div className="flex h-full flex-col justify-between border border-dashed border-[#171717]/20 bg-[#FAFAF8] p-6">
+              <div className="flex h-full flex-col justify-between border border-dashed border-[#650B12]/20 bg-[#F6E2CD]/20 p-6">
                 <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#171717]/50">
-                    More reviews coming soon
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#650B12]/55">
+                    More feedback welcome
                   </p>
-                  <h3 className="mt-4 font-display text-2xl leading-tight text-[#171717]">
+                  <h3 className="mt-4 font-display text-2xl leading-tight text-[#650B12]">
                     Genuine guest feedback, added as it’s verified.
                   </h3>
-                  <p className="mt-4 text-sm leading-7 text-[#171717]/65">
-                    This section is ready for additional real Google reviews, including reviewer
-                    names, ratings, dates, and review text.
+                  <p className="mt-4 text-sm leading-7 text-[#650B12]/70">
+                    This section shows only real guest feedback. Additional verified reviews can be added here
+                    with the guest name, rating, date, and review text when available.
                   </p>
                 </div>
 
-                <div className="mt-8 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#171717]/55">
+                <div className="mt-8 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#650B12]/60">
                   <GoogleMark />
-                  <span>Verified reviews only</span>
+                  <span>Share genuine feedback on Google Maps</span>
                 </div>
               </div>
             </Reveal>
@@ -180,31 +207,30 @@ export function GuestReviews() {
             {[0, 1, 2].map((index) => (
               <div
                 key={index}
-                className="border border-dashed border-[#171717]/15 bg-[#FAFAF8] p-6"
+                className="border border-dashed border-[#650B12]/15 bg-[#F6E2CD]/20 p-6"
               >
                 <div className="flex items-center gap-3">
-                  <div className="h-11 w-11 rounded-full bg-[#171717]/6" />
+                  <div className="h-11 w-11 rounded-full bg-[#650B12]/8" />
                   <div className="space-y-2">
-                    <div className="h-3 w-28 bg-[#171717]/8" />
-                    <div className="h-2.5 w-20 bg-[#171717]/6" />
+                    <div className="h-3 w-28 bg-[#650B12]/10" />
+                    <div className="h-2.5 w-20 bg-[#650B12]/8" />
                   </div>
                 </div>
-                <div className="mt-5 h-3 w-24 bg-[#171717]/8" />
+                <div className="mt-5 h-3 w-24 bg-[#650B12]/10" />
                 <div className="mt-5 space-y-2">
-                  <div className="h-2.5 w-full bg-[#171717]/6" />
-                  <div className="h-2.5 w-full bg-[#171717]/6" />
-                  <div className="h-2.5 w-4/5 bg-[#171717]/6" />
+                  <div className="h-2.5 w-full bg-[#650B12]/8" />
+                  <div className="h-2.5 w-full bg-[#650B12]/8" />
+                  <div className="h-2.5 w-4/5 bg-[#650B12]/8" />
                 </div>
-                <p className="mt-6 text-xs leading-6 text-[#171717]/50">
-                  Genuine Google review placeholder. Add verified guest name, rating, date, and
-                  review text here.
+                <p className="mt-6 text-xs leading-6 text-[#650B12]/55">
+                  Verified guest review placeholder. Add genuine guest name, rating, date, and review text here.
                 </p>
               </div>
             ))}
           </div>
         )}
 
-        <p className="mt-6 text-[11px] leading-6 text-[#171717]/45">
+        <p className="mt-6 text-[11px] leading-6 text-[#650B12]/50">
           Only verified guest feedback is shown. No ratings or testimonials are fabricated.
         </p>
       </div>

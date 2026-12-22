@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { business, footerNav } from "@/data/business";
@@ -10,21 +10,11 @@ export function Footer() {
       <div className="container-page py-16 sm:py-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1.2fr] lg:gap-10">
           <div>
-            <Link href="/" className="inline-flex" aria-label="Ananthagirihills Amazing Camping home">
-              <Image
-                src="/images/ananthagiri-hills-logo.jpg"
-                alt="Ananthagirihills Amazing Camping"
-                width={240}
-                height={150}
-                sizes="(max-width: 640px) 210px, 240px"
-                className="h-auto w-[210px] max-w-full object-contain sm:w-[240px]"
-              />
-            </Link>
             <p className="mt-4 font-display text-xl tracking-[-0.02em] text-ink">
               Ananthagirihills Amazing Camping
             </p>
             <p className="mt-4 max-w-sm text-sm leading-7 text-ink/65">
-              A nature-focused camping experience in Vikarabad, Telangana — lakeside surroundings, outdoor games,
+              A nature-focused camping experience in Vikarabad, Telangana â€” lakeside surroundings, outdoor games,
               rope activities, food and evenings under the stars.
             </p>
             <a
@@ -89,7 +79,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-ink pt-7 text-xs text-ink/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {business.name}. All rights reserved.
+            Â© {new Date().getFullYear()} {business.name}. All rights reserved.
           </p>
           <p>
             Designed &amp; Developed by{" "}
@@ -107,6 +97,7 @@ export function Footer() {
     </footer>
   );
 }
+
 
 
 

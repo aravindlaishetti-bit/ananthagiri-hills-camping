@@ -28,7 +28,7 @@ const sectionMap: Record<string, string> = {
 };
 
 const bookingMessage =
-  "Hello Ananthagiri Hills Camping! I would like to book my camping. Please share availability and details.";
+  "Hello ARAHA HILLS! I would like to book my camping. Please share availability and details.";
 
 export function Header() {
   const pathname = usePathname();

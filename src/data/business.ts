@@ -4,9 +4,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://example.com";
 
 export const business = {
   name: "Ananthagiri Hills Harha Camping Adventure & Heavens Lakeview Resort",
-  shortName: "Ananthagiri Hills Camping",
+  shortName: "ARAHA HILLS",
   legalLocation: "Ananthagiri Hills, Vikarabad, Telangana, India",
-  locationLabel: "ANANTHAGIRI HILLS Â· VIKARABAD Â· TELANGANA",
+  locationLabel: "ARAHA HILLS · VIKARABAD · TELANGANA",
   phoneDisplay: "+91 6305519393",
   phoneDial: "+916305519393",
   whatsappNumber: "916305519393",
@@ -15,8 +15,11 @@ export const business = {
   mapsUrl: "https://maps.app.goo.gl/G927UC3h7VuKYeAv8?g_st=iwb",
   siteUrl,
   prices: {
-    normal: 2000,
-    newYear: 3000,
+    normalAdult: 1600,
+    normalChild: 900,
+    lakeViewAdult: 2000,
+    lakeViewChild: 1200,
+    newYear: 2699,
   },
   announcement: {
     enabled: true,
@@ -29,7 +32,7 @@ export const business = {
     heading: "Welcome 2027 Under The Stars.",
     description:
       "Celebrate the New Year surrounded by nature, lakeside views, outdoor experiences, delicious food and unforgettable memories.",
-    price: 3000,
+    price: 2699,
     enquiryLabel: "Enquire for New Year camping",
   },
   social: {
@@ -76,5 +79,3 @@ export const footerNav = [
     ],
   },
 ] as const;
-
-

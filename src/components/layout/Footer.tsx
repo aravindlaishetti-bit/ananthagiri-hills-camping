@@ -26,7 +26,7 @@ export function Footer() {
             </p>
             <a
               href={whatsappLink(
-                "Hello Ananthagiri Hills Camping! I would like to enquire about camping. Please share the details.",
+                "Hello ARAHA HILLS! I would like to enquire about camping. Please share the details.",
               )}
               target="_blank"
               rel="noopener noreferrer"

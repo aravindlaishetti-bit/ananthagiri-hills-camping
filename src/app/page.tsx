@@ -1,11 +1,11 @@
 ﻿import Script from "next/script";
 import { AboutCampsite } from "@/components/sections/AboutCampsite";
 import { ActivitiesSection } from "@/components/sections/ActivitiesSection";
-import { CamperStories } from "@/components/sections/CamperStories";
 import { ExperienceHighlights } from "@/components/sections/ExperienceHighlights";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FoodSection } from "@/components/sections/FoodSection";
 import { GallerySection } from "@/components/sections/GallerySection";
+import { GuestReviews } from "@/components/sections/GuestReviews";
 import { Hero } from "@/components/sections/Hero";
 import { ItinerarySection } from "@/components/sections/ItinerarySection";
 import { LocationSection } from "@/components/sections/LocationSection";
@@ -37,12 +37,12 @@ export default function HomePage() {
       <ItinerarySection />
       <GallerySection />
       <VideoSection />
-      <CamperStories />
+      <GuestReviews />
       <WhyChooseUs />
       <ExperienceHighlights />
       <LocationSection />
       <FaqSection limit={8} />
-</>
+    </>
   );
 }
 

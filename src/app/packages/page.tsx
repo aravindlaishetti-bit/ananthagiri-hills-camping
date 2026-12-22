@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Camping Packages & Prices",
   description:
-    "Explore five camping packages at Ananthagiri Hills, including New Year lakeside camping, lakeview, budget and premium stays. Enquire directly on WhatsApp.",
+    "Explore camping packages at ARAHA HILLS, including New Year Lakeside Camping 2027, Normal Camping and Lake View Camping. Enquire directly on WhatsApp.",
   path: "/packages",
 });
 
@@ -19,9 +19,9 @@ export default function PackagesPage() {
         path="/packages"
         eyebrow="Camping packages"
         title="Find your perfect escape."
-        description="Explore our camping experiences, compare prices and choose the stay that suits you."
-        image="/images/camping/normal-camping.webp"
-        imageAlt="Camping setup at Ananthagiri Hills"
+        description="Explore our camping experiences, compare prices and choose the stay that suits you — including our New Year Lakeside Camping 2027 special."
+        image="/images/packages/new-year/new2.jpeg"
+        imageAlt="Lakeside camping at ARAHA HILLS"
         crumbs={[{ label: "Packages" }]}
       />
       <PackagesSection />

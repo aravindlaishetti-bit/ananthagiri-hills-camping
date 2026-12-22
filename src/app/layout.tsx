@@ -26,11 +26,11 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
   title: {
-    default: "Ananthagiri Hills Camping | Lakeview Camping & Adventure Near Hyderabad",
-    template: "%s | Ananthagiri Hills Camping",
+    default: "ARAHA HILLS | Lakeside Camping & Resort Experiences Near Hyderabad",
+    template: "%s | ARAHA HILLS",
   },
   description:
-    "Experience lakeside camping, outdoor games, rope activities and delicious meals at Ananthagiri Hills, Vikarabad. Explore camping packages starting at ₹2,000 per person and enquire directly on WhatsApp.",
+    "Experience lakeside camping, outdoor games, rope activities and delicious meals at ARAHA HILLS, Vikarabad. Explore camping packages including New Year Lakeside Camping 2027 and enquire directly on WhatsApp.",
   keywords: [
     "Ananthagiri Hills camping",
     "Ananthagiri Hills camping price",
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: business.shortName,
-    title: "Ananthagiri Hills Camping | Lakeview Camping & Adventure Near Hyderabad",
+    title: "ARAHA HILLS | Lakeside Camping & Resort Experiences Near Hyderabad",
     description:
-      "Lakeside camping, outdoor games, rope activities and delicious meals in Ananthagiri Hills, Vikarabad. Enquire directly on WhatsApp.",
+      "Lakeside camping, outdoor games, rope activities and delicious meals at ARAHA HILLS, Vikarabad. Enquire directly on WhatsApp.",
     url: "/",
     images: [
       {
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ananthagiri Hills Camping | Lakeview Camping & Adventure Near Hyderabad",
+    title: "ARAHA HILLS | Lakeside Camping & Resort Experiences Near Hyderabad",
     description: "Lakeside camping and outdoor adventure near Hyderabad. Enquire directly on WhatsApp.",
     images: ["/images/hero/campsite-hero.webp"],
   },

@@ -23,7 +23,7 @@ const contacts = [
     label: "WhatsApp",
     value: business.phoneDisplay,
     href: whatsappLink(
-      "Hello Ananthagiri Hills Camping! I would like to know the route and directions to the campsite.",
+      "Hello ARAHA HILLS! I would like to know the route and directions to the campsite.",
     ),
   },
 ];

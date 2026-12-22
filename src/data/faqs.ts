@@ -4,7 +4,7 @@ export const faqs: FaqItem[] = [
   {
     question: "What is the camping price at Ananthagiri Hills?",
     answer:
-      "Normal camping is ₹2,000 per person. The campsite team shares final inclusions and payment details during the WhatsApp enquiry.",
+      "Normal Camping is ₹1,600 per adult and ₹900 per child. Lake View Camping is ₹2,000 per adult and ₹1,200 per child. New Year Lakeside Camping 2027 is ₹2,699 per person. The campsite team shares final inclusions and payment details during the WhatsApp enquiry.",
   },
   {
     question: "How much does New Year camping cost?",

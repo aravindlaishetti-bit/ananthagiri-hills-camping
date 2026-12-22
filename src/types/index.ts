@@ -1,9 +1,39 @@
 ﻿export type PackageId = "normal" | "new-year" | "new-year-grand" | "budget" | "premium";
 
+export interface PackagePriceOption {
+  label: string;
+  price: number;
+  unit: string;
+  note?: string;
+}
+
+export interface PackageMenuSection {
+  title: string;
+  timing?: string;
+  items: string[];
+}
+
+export interface PackageMediaImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
+export interface PackageMediaVideo {
+  src: string;
+  poster: string;
+  title: string;
+}
+
 export interface CampingPackage {
   id: PackageId;
   name: string;
+  /** Primary/display price (adult per-person price). */
   price: number;
+  priceLabel?: string;
+  priceOptions?: PackagePriceOption[];
+  childPriceNote?: string;
   description: string;
   image: string;
   imageAlt: string;
@@ -16,6 +46,15 @@ export interface CampingPackage {
   checkIn?: string;
   checkOut?: string;
   badge?: string;
+  offerLabel?: string;
+  urgencyLabel?: string;
+  featured?: boolean;
+  dateLabel?: string;
+  experienceLabel?: string;
+  detailHighlights?: string[];
+  gallery?: PackageMediaImage[];
+  video?: PackageMediaVideo;
+  menuSections?: PackageMenuSection[];
 }
 
 export interface Activity {

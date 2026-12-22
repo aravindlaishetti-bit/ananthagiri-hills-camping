@@ -7,7 +7,7 @@ export function WhatsAppButton() {
   return (
     <a
       href={whatsappLink(
-        "Hello Ananthagiri Hills Camping! I would like to enquire about camping. Please share availability, package inclusions and booking details."
+        "Hello ARAHA HILLS! I would like to enquire about camping. Please share availability, package inclusions and booking details."
       )}
       target="_blank"
       rel="noopener noreferrer"

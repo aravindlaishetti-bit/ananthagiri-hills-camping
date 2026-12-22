@@ -1,5 +1,5 @@
-import { business } from "@/data/business";
-import { getPackage } from "@/data/packages";
+﻿import { business } from "@/data/business";
+import { formatInr, getPackage } from "@/data/packages";
 import type { PackageId } from "@/types";
 
 export interface BookingEnquiry {
@@ -10,15 +10,29 @@ export interface BookingEnquiry {
   message?: string;
 }
 
+function packagePriceSummary(packageId: PackageId): string {
+  const selected = getPackage(packageId);
+
+  if (selected.id === "budget") {
+    return "Adult: ₹1,600, Child: ₹900";
+  }
+
+  if (selected.id === "normal") {
+    return "Adult: ₹2,000, Child: ₹1,200";
+  }
+
+  return `${formatInr(selected.price)} per person`;
+}
+
 export function buildEnquiryMessage(enquiry: BookingEnquiry): string {
   const selected = getPackage(enquiry.packageId);
   const lines = [
-    "Hello Ananthagiri Hills Camping!",
+    "Hello ARAHA HILLS!",
     "",
     "I would like to enquire about camping.",
     "",
     `Name: ${enquiry.name.trim()}`,
-    `Package: ${selected.name} (₹${selected.price.toLocaleString("en-IN")} per person)`,
+    `Package: ${selected.name} (${packagePriceSummary(selected.id)})`,
     `Travel Date: ${enquiry.travelDate.trim() || "Not specified"}`,
     `Guests: ${enquiry.guests}`,
   ];
@@ -46,14 +60,32 @@ export function bookingWhatsappLink(enquiry: BookingEnquiry): string {
 }
 
 export function packageWhatsappLink(packageId: PackageId): string {
+  if (packageId === "new-year") {
+    return whatsappLink(
+      "Hello ARAHA HILLS! I would like to enquire about New Year Lakeside Camping 2027 at ₹2,699 per person. Please share availability, food menu and booking details.",
+    );
+  }
+
+  if (packageId === "budget") {
+    return whatsappLink(
+      "Hello ARAHA HILLS! I would like to enquire about Normal Camping. Adult: ₹1,600, Child: ₹900. Please share availability and booking details.",
+    );
+  }
+
+  if (packageId === "normal") {
+    return whatsappLink(
+      "Hello ARAHA HILLS! I would like to enquire about Lake View Camping. Adult: ₹2,000, Child: ₹1,200. Please share availability and booking details.",
+    );
+  }
+
+  const selected = getPackage(packageId);
   return whatsappLink(
-    `Hello Ananthagiri Hills Camping! I would like to enquire about ${getPackage(packageId).name} (₹${getPackage(packageId).price.toLocaleString("en-IN")} per person). Please share availability, inclusions and booking details.`,
+    `Hello ARAHA HILLS! I would like to enquire about ${selected.name} (${packagePriceSummary(packageId)}). Please share availability, inclusions and booking details.`,
   );
 }
 
 export function genericEnquiryLink(topic: string): string {
   return whatsappLink(
-    `Hello Ananthagiri Hills Camping! I would like to know more about ${topic}. Please share the details.`,
+    `Hello ARAHA HILLS! I would like to know more about ${topic}. Please share the details.`,
   );
 }
-

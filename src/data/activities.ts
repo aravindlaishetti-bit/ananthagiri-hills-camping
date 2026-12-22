@@ -61,5 +61,5 @@ export const paidActivities: Activity[] = [
 ];
 
 export const activityEnquiryNote =
-  "Paid activities are not included in the normal camping package. Prices and availability are shared directly by the campsite team.";
+  "Paid activities are not included in standard camping packages. Prices and availability are shared directly by the campsite team.";
 

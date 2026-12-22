@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHero } from "@/components/ui/PageHero";
 import { faqs } from "@/data/faqs";
 import { faqSchema } from "@/lib/jsonld";
@@ -10,16 +10,14 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Frequently Asked Questions",
   description:
-    "Answers about Ananthagirihills Amazing Camping camping prices, included activities, paid extras, meals, timings, washrooms, safety and WhatsApp booking.",
+    "Answers about camping prices, included activities, paid extras, meals, timings, washrooms, safety and WhatsApp booking at Ananthagirihills Amazing Camping, Ananthagiri Hills, Vikarabad.",
   path: "/faq",
 });
 
 export default function FaqPage() {
   return (
     <>
-      <Script id="faq-schema-page" type="application/ld+json" strategy="afterInteractive">
-        {JSON.stringify(faqSchema(faqs))}
-      </Script>
+      <JsonLd id="faq-schema" data={faqSchema(faqs)} />
       <PageHero
         path="/faq"
         eyebrow="FAQs"

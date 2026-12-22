@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Activities & Adventures",
   description:
-    "Box cricket, volleyball and rope activities are included with normal camping. ATV rides, dirt bikes, paintball and archery are available as paid extras at Ananthagiri Hills.",
+    "Box cricket, volleyball and rope activities are included with Lake View Camping at Ananthagirihills Amazing Camping, Ananthagiri Hills, Vikarabad. ATV rides, dirt bikes, paintball and archery are available as paid extras.",
   path: "/activities",
 });
 

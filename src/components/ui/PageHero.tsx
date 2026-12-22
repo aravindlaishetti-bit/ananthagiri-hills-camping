@@ -1,6 +1,6 @@
 ﻿import Image from "next/image";
-import Script from "next/script";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { breadcrumbSchema } from "@/lib/jsonld";
 
 interface PageHeroProps {
@@ -21,13 +21,10 @@ export function PageHero({ eyebrow, title, description, image, imageAlt, path, c
 
   return (
     <section className="border-b border-ink bg-paper pt-28 sm:pt-32 lg:pt-36">
-      <Script
+      <JsonLd
         id={`breadcrumb-schema-${path.replace(/\//g, "-") || "home"}`}
-        type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {JSON.stringify(breadcrumbSchema(schemaItems))}
-      </Script>
+        data={breadcrumbSchema(schemaItems)}
+      />
 
       <div className="container-page grid items-center gap-10 pb-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-20">
         <div>

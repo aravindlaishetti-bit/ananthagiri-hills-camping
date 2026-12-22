@@ -1,6 +1,8 @@
 import type { NavItem } from "@/types";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://example.com";
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.ananthagirihillsamazingcamping.com"
+).replace(/\/+$/, "");
 
 export const business = {
   name: "Ananthagirihills Amazing Camping",

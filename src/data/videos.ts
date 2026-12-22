@@ -4,7 +4,7 @@ export const videoItems: VideoItem[] = [
   {
     id: "video-01",
     title: "Camping Moments 01",
-    description: "Take a look at the experiences and atmosphere of Ananthagirihills Amazing Camping camping.",
+    description: "Take a look at the experiences and atmosphere of Ananthagirihills Amazing Camping.",
     poster: "/images/gallery/campsite-moment-02.webp",
     posterAlt: "Outdoor campsite experience",
     posterWidth: 1200,
@@ -54,7 +54,7 @@ export const videoItems: VideoItem[] = [
   {
     id: "video-06",
     title: "Camping Moments 06",
-    description: "More memories from the Ananthagirihills Amazing Camping camping experience.",
+    description: "More memories from the Ananthagirihills Amazing Camping experience.",
     poster: "/images/gallery/campsite-moment-11.webp",
     posterAlt: "Camping experience",
     posterWidth: 1200,
@@ -74,9 +74,9 @@ export const videoItems: VideoItem[] = [
   {
     id: "video-08",
     title: "Camping Moments 08",
-    description: "Enjoy the final glimpse of the Ananthagirihills Amazing Camping camping experience.",
+    description: "Enjoy the final glimpse of the Ananthagirihills Amazing Camping experience.",
     poster: "/images/gallery/campsite-moment-20.webp",
-    posterAlt: "Ananthagirihills Amazing Camping camping moments",
+    posterAlt: "Ananthagirihills Amazing Camping moments",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid8.mp4", type: "video/mp4" }],

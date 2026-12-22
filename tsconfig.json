@@ -37,6 +37,7 @@
                 ],
     "exclude":  [
                     "node_modules",
-                    "backup-before-pure-white-black"
+                    "backup-before-pure-white-black",
+                    "backup-before-final-burgundy-theme"
                 ]
 }

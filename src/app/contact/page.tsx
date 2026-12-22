@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Contact Us",
   description:
-    "Contact Ananthagirihills Amazing Camping on WhatsApp, phone or email. Get directions to the campsite in Ananthagiri Hills, Vikarabad, Telangana.",
+    "Contact Ananthagirihills Amazing Camping on WhatsApp (+91 6305519393), phone or email. Get Google Maps directions to the campsite in Ananthagiri Hills, Vikarabad, Telangana, near Hyderabad.",
   path: "/contact",
 });
 

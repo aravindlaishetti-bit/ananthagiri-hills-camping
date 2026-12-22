@@ -48,10 +48,10 @@ export function ActivitiesSection() {
                 Included
               </span>
               <h3 className="mt-3 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-                Part of normal camping
+                Included with Lake View Camping
               </h3>
               <p className="mt-2 text-sm leading-6 text-ink/60">
-                Enjoy these activities as part of your regular camping experience.
+                Enjoy these activities as part of your Lake View Camping stay. Check inclusions for your selected package.
               </p>
             </div>
 

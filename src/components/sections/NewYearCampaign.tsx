@@ -63,7 +63,7 @@ export function NewYearCampaign() {
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-black/5 sm:aspect-[5/4] lg:aspect-[4/5]">
                 <Image
                   src="/images/campaign/new-year-bonfire.webp"
-                  alt="New Year bonfire camping experience"
+                  alt="New Year bonfire camping experience at Ananthagirihills Amazing Camping, Ananthagiri Hills"
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover transition-transform duration-700 hover:scale-105"

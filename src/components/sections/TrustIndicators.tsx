@@ -21,9 +21,9 @@ export function TrustIndicators() {
               {item.number}
             </span>
             <div>
-              <h2 className="font-body text-sm font-semibold tracking-tight text-ink">
+              <p className="font-body text-sm font-semibold tracking-tight text-ink">
                 {item.title}
-              </h2>
+              </p>
               <p className="mt-1 text-xs leading-5 text-ink/55">
                 {item.detail}
               </p>

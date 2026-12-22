@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "About Us",
   description:
-    "Learn about the nature-focused camping experience at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — tent stays, lakeside surroundings, outdoor games and meals.",
+    "Learn about Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad, near Hyderabad — tent stays, lakeside surroundings, outdoor games and meals.",
   path: "/about",
 });
 

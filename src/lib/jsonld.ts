@@ -1,15 +1,25 @@
 ﻿import { business } from "@/data/business";
 import { campingPackages } from "@/data/packages";
 
-export function organizationSchema() {
+const businessId = `${business.siteUrl}/#business`;
+
+export function absoluteUrl(path = "/") {
+  return new URL(path, business.siteUrl).toString();
+}
+
+export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "Campground",
+    "@id": businessId,
     name: business.name,
-    alternateName: business.shortName,
-    email: business.email,
-    telephone: business.phoneDial,
+    description:
+      "Tent camping and outdoor experiences in Ananthagiri Hills, Vikarabad, Telangana, with lakeside surroundings, activities and meals.",
     url: business.siteUrl,
+    telephone: business.phoneDial,
+    email: business.email,
+    image: absoluteUrl("/images/hero/campsite-hero.webp"),
+    hasMap: business.mapsUrl,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Vikarabad",
@@ -19,24 +29,39 @@ export function organizationSchema() {
   };
 }
 
-export function offersSchema() {
+export function packagesSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
+    name: `Camping packages at ${business.name}`,
     itemListElement: campingPackages.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
       item: {
-        "@type": "Product",
-        name: `${item.name} at ${business.shortName}`,
+        "@type": "Service",
+        "@id": `${absoluteUrl("/packages")}#${item.id}`,
+        name: `${item.name} at ${business.name}`,
         description: item.description,
-        image: new URL(item.image, business.siteUrl).toString(),
-        offers: {
-          "@type": "Offer",
-          priceCurrency: "INR",
-          price: item.price,
-          url: business.siteUrl,
+        image: absoluteUrl(item.image),
+        provider: { "@id": businessId },
+        areaServed: {
+          "@type": "Place",
+          name: "Ananthagiri Hills, Vikarabad, Telangana",
         },
+        offers: item.priceOptions
+          ? item.priceOptions.map((option) => ({
+              "@type": "Offer",
+              name: option.label,
+              priceCurrency: "INR",
+              price: option.price,
+              url: absoluteUrl("/packages"),
+            }))
+          : {
+              "@type": "Offer",
+              priceCurrency: "INR",
+              price: item.price,
+              url: absoluteUrl("/packages"),
+            },
       },
     })),
   };
@@ -46,6 +71,7 @@ export function faqSchema(items: { question: string; answer: string }[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    inLanguage: "en-IN",
     mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.question,
@@ -62,8 +88,7 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: new URL(item.path, business.siteUrl).toString(),
+      item: absoluteUrl(item.path),
     })),
   };
 }
-

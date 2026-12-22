@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Photo & Video Gallery",
   description:
-    "Browse original campsite photographs from Ananthagiri Hills â€” tents, nature, adventure, food and bonfire evenings.",
+    "Browse campsite photographs from Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — tents, nature, outdoor activities, food and bonfire evenings.",
   path: "/gallery",
 });
 

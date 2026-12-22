@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Safety & Important Information",
   description:
-    "Important safety information for camping at Ananthagiri Hills â€” supervision, lake safety, personal belongings and health disclosures.",
+    "Important safety information for camping at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — supervision, lake safety, personal belongings and health disclosures.",
   path: "/safety",
 });
 

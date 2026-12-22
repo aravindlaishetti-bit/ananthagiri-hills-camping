@@ -6,7 +6,8 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Privacy Policy",
-  description: "How enquiry information is handled on the Ananthagirihills Amazing Camping website.",
+  description:
+    "How enquiry information is handled on the Ananthagirihills Amazing Camping website in Ananthagiri Hills, Vikarabad.",
   path: "/privacy",
 });
 

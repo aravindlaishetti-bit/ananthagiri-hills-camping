@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { business } from "@/data/business";
+import { absoluteUrl } from "@/lib/jsonld";
 
 interface PageMetadataInput {
   title: string;
@@ -8,7 +9,7 @@ interface PageMetadataInput {
 }
 
 export function createMetadata({ title, description, path = "/" }: PageMetadataInput): Metadata {
-  const url = new URL(path, business.siteUrl).toString();
+  const url = absoluteUrl(path);
 
   return {
     title,
@@ -23,7 +24,7 @@ export function createMetadata({ title, description, path = "/" }: PageMetadataI
       url,
       images: [
         {
-          url: new URL("/images/hero/campsite-hero.webp", business.siteUrl).toString(),
+          url: absoluteUrl("/images/hero/campsite-hero.webp"),
           width: 1375,
           height: 917,
           alt: "Ananthagirihills Amazing Camping campsite in Ananthagiri Hills",
@@ -34,9 +35,8 @@ export function createMetadata({ title, description, path = "/" }: PageMetadataI
       card: "summary_large_image",
       title,
       description,
-      images: [new URL("/images/hero/campsite-hero.webp", business.siteUrl).toString()],
+      images: [absoluteUrl("/images/hero/campsite-hero.webp")],
     },
     robots: { index: true, follow: true },
   };
 }
-

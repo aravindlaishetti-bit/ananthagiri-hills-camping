@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Camping Packages & Prices",
   description:
-    "Explore camping packages at Ananthagirihills Amazing Camping, including New Year Lakeside Camping 2027, Normal Camping and Lake View Camping. Enquire directly on WhatsApp.",
+    "Compare camping packages and prices at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — New Year Lakeside Camping 2027 at ₹2,699 per person, Lake View Camping from ₹2,000 per adult and Normal Camping from ₹1,600 per adult. Enquire on WhatsApp.",
   path: "/packages",
 });
 

@@ -9,8 +9,9 @@ Premium, mobile-first camping and adventure website built with Next.js App Route
 - **Phone / WhatsApp:** +91 6305519393 (`916305519393`)
 - **Email:** sunriseananthagiriadventure@gmail.com
 - **Google Maps:** https://maps.app.goo.gl/G927UC3h7VuKYeAv8?g_st=iwb
-- **Normal camping:** ₹2,000 per person
-- **New Year camping:** ₹3,000 per person
+- **Normal Camping:** ₹1,600 per adult / ₹900 per child
+- **Lake View Camping:** ₹2,000 per adult / ₹1,200 per child
+- **New Year Lakeside Camping 2027:** ₹2,699 per person
 - **Primary conversion:** direct WhatsApp enquiries. No backend or customer data storage.
 - **Designer credit:** Designed & Developed by [Aravind Laishetti](https://www.linkedin.com/in/aravind-laishetti-32491037a)
 
@@ -36,12 +37,12 @@ npm run start
 
 1. Import the project into Vercel.
 2. Set the environment variable:
-   - `NEXT_PUBLIC_SITE_URL` = the final production URL, for example `https://your-domain.com`
+   - `NEXT_PUBLIC_SITE_URL` = `https://www.ananthagirihillsamazingcamping.com`
 3. Build command: `npm run build`
 4. Output: Next.js default.
 5. No other environment variables are required.
 
-> The fallback value in code is `https://example.com`, used only before a real domain is configured. Set `NEXT_PUBLIC_SITE_URL` before going live so canonical URLs, Open Graph images, sitemap and structured data use the correct domain.
+> The fallback value in `src/data/business.ts` is `https://www.ananthagirihillsamazingcamping.com`. Set `NEXT_PUBLIC_SITE_URL` explicitly in production if the site is served from a different host so canonical URLs, Open Graph images, sitemap and structured data use the correct domain.
 
 ## 4. Where to make common updates
 
@@ -63,7 +64,7 @@ All repeatable business information is centralised in `src/data/`.
 
 ### Change a price
 
-Update `prices.normal` or `prices.newYear` in `src/data/business.ts`, and the matching `price` value in `src/data/packages.ts`. The campaign price is `campaign.price` in `src/data/business.ts`.
+Update the relevant `prices` fields (`normalAdult`, `normalChild`, `lakeViewAdult`, `lakeViewChild`, `newYear`) in `src/data/business.ts`, the matching `price` / `priceOptions` values in `src/data/packages.ts`, and the price answers in `src/data/faqs.ts`. The campaign price is `campaign.price` in `src/data/business.ts`.
 
 ### Show or hide the New Year campaign
 
@@ -118,13 +119,13 @@ Home, About, Camping Packages, Activities & Adventures, Food & Dining, Gallery, 
 
 ## 7. SEO / AEO / GEO implementation
 
-- Unique titles, descriptions and canonical URLs per page.
-- Open Graph and Twitter metadata.
-- `sitemap.xml` and `robots.txt`.
-- Semantic landmarks, single H1 per page, descriptive alt text and breadcrumbs.
-- FAQPage, Organization, Product/Offer and Breadcrumb structured data where appropriate. No fabricated ratings or reviews.
-- Question-based FAQ content for answer engines.
-- Consistent business entity, location, contact details and pricing across all pages.
+- Unique titles, descriptions and absolute canonical URLs per page, derived from `business.siteUrl`.
+- Open Graph and Twitter metadata with absolute URLs.
+- `sitemap.xml` and `robots.txt` pointing to the production domain.
+- Semantic landmarks, single H1 per page, descriptive alt text, heading hierarchy and breadcrumbs.
+- One `Campground` (Schema.org LocalBusiness subtype) entity in the root layout, `Service`/`Offer` package list on the homepage, `FAQPage` on `/faq` and `BreadcrumbList` on subpages. No duplicate or fabricated ratings, reviews, awards, coordinates or street address.
+- Direct, factual question-based FAQ answers for search and answer engines.
+- Consistent business name, Ananthagiri Hills/Vikarabad location, contact details and package pricing across all pages.
 - Next.js Image with AVIF/WebP, responsive sizes, priority only for hero imagery, lazy loading below the fold.
 - Fonts are self-hosted through `next/font`, with limited weights.
 - `prefers-reduced-motion` is respected.
@@ -154,7 +155,8 @@ Executed on the production build:
 - Booking form validation verified.
 - Pre-filled WhatsApp message verified: name, package, date and guest count are encoded correctly.
 - Mobile menu and gallery lightbox verified.
-- Three JSON-LD scripts parsed successfully.
+- Server-rendered JSON-LD scripts parsed successfully (`Campground`, `Service`/`Offer`, `FAQPage`, `BreadcrumbList`) with no duplicate schemas.
+- Canonical, Open Graph and Twitter URLs, sitemap and robots.txt all use `https://www.ananthagirihillsamazingcamping.com`.
 - 36 images on home, 22 on gallery, 4 on packages and 8 on about: zero broken images.
 - No browser console errors.
 
@@ -162,7 +164,7 @@ Executed on the production build:
 
 These are intentionally configurable and/or marked as pending rather than invented:
 
-1. Final production domain / `NEXT_PUBLIC_SITE_URL`.
+1. Confirm DNS and deployment for `https://www.ananthagirihillsamazingcamping.com` and verify the property in Google Search Console.
 2. Verified social media profile URLs.
 3. Original campsite videos and approved posters.
 4. Check-in and check-out times.

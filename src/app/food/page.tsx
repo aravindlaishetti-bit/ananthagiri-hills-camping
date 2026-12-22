@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Food & Dining",
   description:
-    "Hi-tea, dinner and breakfast at Ananthagirihills Amazing Camping camping in Ananthagiri Hills. Dinner 8:30 PM–10:30 PM, breakfast 8:30 AM–10:00 AM. Menus are confirmed for your selected date.",
+    "Hi-tea, dinner, breakfast and New Year menus at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad. Dinner 8:30 PM–10:30 PM, breakfast 8:30 AM–10:00 AM. Menus are confirmed for your selected date.",
   path: "/food",
 });
 

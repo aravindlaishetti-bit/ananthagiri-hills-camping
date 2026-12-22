@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Camping Experience & Itinerary",
   description:
-    "An indicative camping itinerary at Ananthagiri Hills â€” arrival, hi-tea, outdoor games, dinner, campfire, breakfast and checkout. Timings are confirmed by the operator.",
+    "An indicative camping itinerary at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — arrival, hi-tea, outdoor games, dinner, campfire, breakfast and checkout. Timings are confirmed by the operator.",
   path: "/experience",
 });
 

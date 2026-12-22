@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Booking & Cancellation Policy",
   description:
-    "Reference booking and cancellation information for Ananthagirihills Amazing Camping camping. Older terms are pending reconfirmation by the client.",
+    "Reference booking and cancellation information for Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad. Older terms are pending reconfirmation by the campsite team.",
   path: "/booking-policy",
 });
 

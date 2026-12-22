@@ -1,4 +1,4 @@
-﻿import type { GalleryItem } from "@/types";
+import type { GalleryItem } from "@/types";
 
 export const galleryCategories = [
   "All",
@@ -34,7 +34,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-03",
     src: "/images/gallery/campsite-moment-03.webp",
-    alt: "Campsite moment from the client brochure",
+    alt: "Campsite moment at Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "A moment at camp",
     category: "Guest Experiences",
     width: 832,
@@ -70,7 +70,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-07",
     src: "/images/gallery/campsite-moment-07.webp",
-    alt: "Outdoor adventure at the campsite",
+    alt: "Outdoor adventure at Ananthagirihills Amazing Camping, Ananthagiri Hills",
     caption: "Adventure in the open air",
     category: "Adventure",
     width: 1200,
@@ -79,7 +79,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-08",
     src: "/images/gallery/campsite-moment-08.webp",
-    alt: "Tent setup at the campsite",
+    alt: "Tent setup at the Ananthagirihills Amazing Camping campsite",
     caption: "Your nature stay",
     category: "Tents",
     width: 832,
@@ -97,7 +97,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-10",
     src: "/images/gallery/campsite-moment-10.webp",
-    alt: "Tent stay surrounded by nature",
+    alt: "Tent stay surrounded by nature at Ananthagiri Hills",
     caption: "Camping under the trees",
     category: "Tents",
     width: 999,
@@ -124,7 +124,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-13",
     src: "/images/gallery/campsite-moment-13.webp",
-    alt: "Adventure ride activity at the campsite",
+    alt: "Adventure ride activity at the Ananthagiri Hills campsite",
     caption: "Paid adventure extras",
     category: "Adventure",
     width: 1120,
@@ -142,7 +142,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-15",
     src: "/images/gallery/campsite-moment-15.webp",
-    alt: "Outdoor adventure moment at the campsite",
+    alt: "Outdoor adventure moment at the Ananthagiri Hills campsite",
     caption: "Adventure moments",
     category: "Adventure",
     width: 640,
@@ -151,7 +151,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-16",
     src: "/images/gallery/campsite-moment-16.webp",
-    alt: "Guest experience at the campsite",
+    alt: "Guest experience at the Ananthagirihills Amazing Camping campsite",
     caption: "Memories in the wilderness",
     category: "Guest Experiences",
     width: 640,
@@ -169,7 +169,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "gallery-18",
     src: "/images/gallery/campsite-moment-18.webp",
-    alt: "Tent at the campsite",
+    alt: "Tent at the Ananthagirihills Amazing Camping campsite",
     caption: "Rest after a day outdoors",
     category: "Tents",
     width: 832,
@@ -196,7 +196,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-01",
     src: "/images/camping-gallery/pic1.webp",
-    alt: "Camping photograph 01",
+    alt: "Camping photograph 01 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 01",
     category: "Camping Moments",
     width: 1344,
@@ -205,7 +205,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-02",
     src: "/images/camping-gallery/pic2.webp",
-    alt: "Camping photograph 02",
+    alt: "Camping photograph 02 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 02",
     category: "Camping Moments",
     width: 1200,
@@ -214,7 +214,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-03",
     src: "/images/camping-gallery/pic3.webp",
-    alt: "Camping photograph 03",
+    alt: "Camping photograph 03 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 03",
     category: "Camping Moments",
     width: 1280,
@@ -223,7 +223,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-04",
     src: "/images/camping-gallery/pic4.webp",
-    alt: "Camping photograph 04",
+    alt: "Camping photograph 04 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 04",
     category: "Camping Moments",
     width: 1280,
@@ -232,7 +232,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-05",
     src: "/images/camping-gallery/pic5.webp",
-    alt: "Camping photograph 05",
+    alt: "Camping photograph 05 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 05",
     category: "Camping Moments",
     width: 1280,
@@ -241,7 +241,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-06",
     src: "/images/camping-gallery/pic6.webp",
-    alt: "Camping photograph 06",
+    alt: "Camping photograph 06 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 06",
     category: "Camping Moments",
     width: 2776,
@@ -250,7 +250,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-07",
     src: "/images/camping-gallery/pic7.webp",
-    alt: "Camping photograph 07",
+    alt: "Camping photograph 07 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 07",
     category: "Camping Moments",
     width: 1600,
@@ -259,7 +259,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-08",
     src: "/images/camping-gallery/pic8.webp",
-    alt: "Camping photograph 08",
+    alt: "Camping photograph 08 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 08",
     category: "Camping Moments",
     width: 1280,
@@ -268,7 +268,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-09",
     src: "/images/camping-gallery/pic9.webp",
-    alt: "Camping photograph 09",
+    alt: "Camping photograph 09 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 09",
     category: "Camping Moments",
     width: 720,
@@ -277,7 +277,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-10",
     src: "/images/camping-gallery/pic10.webp",
-    alt: "Camping photograph 10",
+    alt: "Camping photograph 10 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 10",
     category: "Camping Moments",
     width: 1280,
@@ -286,7 +286,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-11",
     src: "/images/camping-gallery/pic11.webp",
-    alt: "Camping photograph 11",
+    alt: "Camping photograph 11 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 11",
     category: "Camping Moments",
     width: 1448,
@@ -295,7 +295,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-12",
     src: "/images/camping-gallery/pic12.webp",
-    alt: "Camping photograph 12",
+    alt: "Camping photograph 12 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 12",
     category: "Camping Moments",
     width: 1280,
@@ -304,7 +304,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-13",
     src: "/images/camping-gallery/pic13.webp",
-    alt: "Camping photograph 13",
+    alt: "Camping photograph 13 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 13",
     category: "Camping Moments",
     width: 1280,
@@ -313,7 +313,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "new-photo-14",
     src: "/images/camping-gallery/pic14.webp",
-    alt: "Camping photograph 14",
+    alt: "Camping photograph 14 from Ananthagirihills Amazing Camping in Ananthagiri Hills",
     caption: "Camping moment 14",
     category: "Camping Moments",
     width: 870,

@@ -1,5 +1,5 @@
 ﻿export const bookingPolicyStatus =
-  "Draft reference only â€” these older terms are published for review and must be reconfirmed by the client before they are treated as final.";
+  "Draft reference only — these older terms are published for review and must be reconfirmed by the campsite team before they are treated as final.";
 
 export const bookingPolicy = {
   advance: "50% advance payment was required to confirm a booking.",

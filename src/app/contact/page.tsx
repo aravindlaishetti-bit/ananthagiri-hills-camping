@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { BookingForm } from "@/components/booking/BookingForm";
 import { LocationSection } from "@/components/sections/LocationSection";
@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Contact Us",
   description:
-    "Contact Ananthagiri Hills Harha Camping Adventure & Heavens Lakeview Resort on WhatsApp, phone or email. Get directions to the campsite in Vikarabad, Telangana.",
+    "Contact Ananthagirihills Amazing Camping on WhatsApp, phone or email. Get directions to the campsite in Ananthagiri Hills, Vikarabad, Telangana.",
   path: "/contact",
 });
 

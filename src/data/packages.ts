@@ -1,12 +1,12 @@
-﻿import type { CampingPackage, PackageId } from "@/types";
+import type { CampingPackage, PackageId } from "@/types";
 
 const newYearGallery = [
-  { src: "/images/packages/new-year/new1.jpeg", alt: "New Year lakeside camping setup at ARAHA HILLS", width: 1200, height: 900 },
-  { src: "/images/packages/new-year/new2.jpeg", alt: "Lakeside camping ambience for New Year celebration at ARAHA HILLS", width: 1200, height: 900 },
-  { src: "/images/packages/new-year/new3.jpeg", alt: "New Year camping night atmosphere at ARAHA HILLS", width: 1200, height: 900 },
-  { src: "/images/packages/new-year/new4.jpeg", alt: "Guests enjoying the New Year camping experience at ARAHA HILLS", width: 1200, height: 900 },
-  { src: "/images/packages/new-year/new5.jpeg", alt: "Outdoor camping moments for New Year at ARAHA HILLS", width: 1200, height: 900 },
-  { src: "/images/packages/new-year/new6.jpeg", alt: "Nature and lakeside views during New Year camping at ARAHA HILLS", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new1.jpeg", alt: "New Year lakeside camping setup at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new2.jpeg", alt: "Lakeside camping ambience for New Year celebration at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new3.jpeg", alt: "New Year camping night atmosphere at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new4.jpeg", alt: "Guests enjoying the New Year camping experience at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new5.jpeg", alt: "Outdoor camping moments for New Year at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year/new6.jpeg", alt: "Nature and lakeside views during New Year camping at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
 ] as const;
 
 export const campingPackages: CampingPackage[] = [
@@ -18,7 +18,7 @@ export const campingPackages: CampingPackage[] = [
     description:
       "Welcome 2027 with an unforgettable lakeside camping experience, surrounded by beautiful nature, exciting activities, delicious food and memorable moments.",
     image: "/images/packages/new-year/new1.jpeg",
-    imageAlt: "New Year lakeside camping at ARAHA HILLS",
+    imageAlt: "New Year lakeside camping at Ananthagirihills Amazing Camping",
     imageWidth: 1200,
     imageHeight: 900,
     duration: "3:00 PM – 11:00 AM",

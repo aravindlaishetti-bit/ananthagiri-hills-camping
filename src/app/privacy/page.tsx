@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
 import { privacySections } from "@/data/policies";
@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createMetadata({
   title: "Privacy Policy",
-  description: "How enquiry information is handled on the Ananthagiri Hills camping website.",
+  description: "How enquiry information is handled on the Ananthagirihills Amazing Camping website.",
   path: "/privacy",
 });
 

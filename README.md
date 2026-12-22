@@ -1,10 +1,10 @@
-# Ananthagiri Hills Harha Camping Adventure & Heavens Lakeview Resort
+# Ananthagirihills Amazing Camping
 
 Premium, mobile-first camping and adventure website built with Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion and Lucide icons.
 
 ## 1. Project snapshot
 
-- **Business name:** Ananthagiri Hills Harha Camping Adventure & Heavens Lakeview Resort
+- **Business name:** Ananthagirihills Amazing Camping
 - **Location:** Ananthagiri Hills, Vikarabad, Telangana, India
 - **Phone / WhatsApp:** +91 6305519393 (`916305519393`)
 - **Email:** sunriseananthagiriadventure@gmail.com

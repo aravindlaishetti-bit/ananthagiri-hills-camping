@@ -1,12 +1,12 @@
-﻿import type { NavItem } from "@/types";
+import type { NavItem } from "@/types";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://example.com";
 
 export const business = {
-  name: "Ananthagiri Hills Harha Camping Adventure & Heavens Lakeview Resort",
-  shortName: "ARAHA HILLS",
+  name: "Ananthagirihills Amazing Camping",
+  shortName: "Ananthagirihills Amazing Camping",
   legalLocation: "Ananthagiri Hills, Vikarabad, Telangana, India",
-  locationLabel: "ARAHA HILLS · VIKARABAD · TELANGANA",
+  locationLabel: "Ananthagiri Hills, Vikarabad, Telangana",
   phoneDisplay: "+91 6305519393",
   phoneDial: "+916305519393",
   whatsappNumber: "916305519393",

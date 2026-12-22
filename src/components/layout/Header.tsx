@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -28,7 +28,7 @@ const sectionMap: Record<string, string> = {
 };
 
 const bookingMessage =
-  "Hello ARAHA HILLS! I would like to book my camping. Please share availability and details.";
+  "Hello Ananthagirihills Amazing Camping! I would like to book my camping. Please share availability and details.";
 
 export function Header() {
   const pathname = usePathname();
@@ -108,7 +108,16 @@ export function Header() {
 
   return (
     <header className={headerClasses}>
-      <div className="container-page flex h-[4.5rem] items-center justify-end gap-7 lg:h-[5rem]">
+      <div className="container-page flex h-[4.5rem] items-center justify-between gap-3 lg:h-[5rem] lg:gap-8">
+        <Link
+          href="/"
+          className={`min-w-0 font-display text-[0.8rem] font-medium leading-tight tracking-[-0.01em] sm:text-base lg:text-lg ${
+            overlayMode ? "text-white" : "text-[#171717]"
+          }`}
+        >
+          Ananthagirihills Amazing Camping
+        </Link>
+
         <nav
           className="ml-auto hidden items-center gap-6 lg:flex xl:gap-8"
           aria-label="Primary navigation"
@@ -180,6 +189,10 @@ export function Header() {
           }`}
         >
           <div className="flex flex-1 flex-col justify-evenly">
+            <div className="border-b border-[#171717]/10 py-4 font-display text-lg font-medium text-[#171717]">
+              Ananthagirihills Amazing Camping
+            </div>
+
             {mobileNav.map((item) => {
               const active = isActive(item.label, item.href);
 

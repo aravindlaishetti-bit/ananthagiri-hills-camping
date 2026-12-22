@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Script from "next/script";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
@@ -10,7 +10,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Frequently Asked Questions",
   description:
-    "Answers about Ananthagiri Hills camping prices, included activities, paid extras, meals, timings, washrooms, safety and WhatsApp booking.",
+    "Answers about Ananthagirihills Amazing Camping camping prices, included activities, paid extras, meals, timings, washrooms, safety and WhatsApp booking.",
   path: "/faq",
 });
 

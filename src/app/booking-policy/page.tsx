@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Info } from "lucide-react";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Booking & Cancellation Policy",
   description:
-    "Reference booking and cancellation information for Ananthagiri Hills camping. Older terms are pending reconfirmation by the client.",
+    "Reference booking and cancellation information for Ananthagirihills Amazing Camping camping. Older terms are pending reconfirmation by the client.",
   path: "/booking-policy",
 });
 

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { business } from "@/data/business";
 import { whatsappLink } from "@/lib/whatsapp";
@@ -7,7 +7,7 @@ export function WhatsAppButton() {
   return (
     <a
       href={whatsappLink(
-        "Hello ARAHA HILLS! I would like to enquire about camping. Please share availability, package inclusions and booking details."
+        "Hello Ananthagirihills Amazing Camping! I would like to enquire about camping. Please share availability, package inclusions and booking details."
       )}
       target="_blank"
       rel="noopener noreferrer"

@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { ArrowUpRight, Mail, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
 import { business } from "@/data/business";
 import { whatsappLink } from "@/lib/whatsapp";
@@ -23,7 +23,7 @@ const contacts = [
     label: "WhatsApp",
     value: business.phoneDisplay,
     href: whatsappLink(
-      "Hello ARAHA HILLS! I would like to know the route and directions to the campsite.",
+      "Hello Ananthagirihills Amazing Camping! I would like to know the route and directions to the campsite.",
     ),
   },
 ];

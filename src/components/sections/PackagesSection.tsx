@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -334,7 +334,7 @@ function PackageDetailModal({
               <ArrowUpRight className="h-4 w-4" />
             </a>
             <p className="mt-3 text-[11px] leading-6 text-[#171717]/50">
-              Enquiry opens WhatsApp with package details. Final availability and booking confirmation are shared by the ARAHA HILLS team.
+              Enquiry opens WhatsApp with package details. Final availability and booking confirmation are shared by the Ananthagirihills Amazing Camping team.
             </p>
           </div>
         </div>
@@ -581,7 +581,7 @@ export function PackagesSection() {
               Choose your camping experience.
             </h2>
             <p className="mt-4 text-sm text-[#171717]/60">
-              From a special New Year lakeside celebration to relaxed camping stays at ARAHA HILLS.
+              From a special New Year lakeside celebration to relaxed camping stays at Ananthagirihills Amazing Camping.
             </p>
           </div>
 

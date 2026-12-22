@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { business } from "@/data/business";
 
 interface PageMetadataInput {
@@ -26,7 +26,7 @@ export function createMetadata({ title, description, path = "/" }: PageMetadataI
           url: new URL("/images/hero/campsite-hero.webp", business.siteUrl).toString(),
           width: 1375,
           height: 917,
-          alt: "Ananthagiri Hills campsite",
+          alt: "Ananthagirihills Amazing Camping campsite in Ananthagiri Hills",
         },
       ],
     },

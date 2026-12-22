@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { FoodSection } from "@/components/sections/FoodSection";
 import { PageHero } from "@/components/ui/PageHero";
@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata: Metadata = createMetadata({
   title: "Food & Dining",
   description:
-    "Hi-tea, dinner and breakfast at Ananthagiri Hills camping. Dinner 8:30 PMâ€“10:30 PM, breakfast 8:30 AMâ€“10:00 AM. Menus are confirmed for your selected date.",
+    "Hi-tea, dinner and breakfast at Ananthagirihills Amazing Camping camping in Ananthagiri Hills. Dinner 8:30 PM–10:30 PM, breakfast 8:30 AM–10:00 AM. Menus are confirmed for your selected date.",
   path: "/food",
 });
 

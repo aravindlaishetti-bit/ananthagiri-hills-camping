@@ -1,4 +1,4 @@
-﻿import { business } from "@/data/business";
+import { business } from "@/data/business";
 import { formatInr, getPackage } from "@/data/packages";
 import type { PackageId } from "@/types";
 
@@ -27,7 +27,7 @@ function packagePriceSummary(packageId: PackageId): string {
 export function buildEnquiryMessage(enquiry: BookingEnquiry): string {
   const selected = getPackage(enquiry.packageId);
   const lines = [
-    "Hello ARAHA HILLS!",
+    "Hello Ananthagirihills Amazing Camping!",
     "",
     "I would like to enquire about camping.",
     "",
@@ -62,30 +62,30 @@ export function bookingWhatsappLink(enquiry: BookingEnquiry): string {
 export function packageWhatsappLink(packageId: PackageId): string {
   if (packageId === "new-year") {
     return whatsappLink(
-      "Hello ARAHA HILLS! I would like to enquire about New Year Lakeside Camping 2027 at ₹2,699 per person. Please share availability, food menu and booking details.",
+      "Hello Ananthagirihills Amazing Camping! I would like to enquire about New Year Lakeside Camping 2027 at ₹2,699 per person. Please share availability, food menu and booking details.",
     );
   }
 
   if (packageId === "budget") {
     return whatsappLink(
-      "Hello ARAHA HILLS! I would like to enquire about Normal Camping. Adult: ₹1,600, Child: ₹900. Please share availability and booking details.",
+      "Hello Ananthagirihills Amazing Camping! I would like to enquire about Normal Camping. Adult: ₹1,600, Child: ₹900. Please share availability and booking details.",
     );
   }
 
   if (packageId === "normal") {
     return whatsappLink(
-      "Hello ARAHA HILLS! I would like to enquire about Lake View Camping. Adult: ₹2,000, Child: ₹1,200. Please share availability and booking details.",
+      "Hello Ananthagirihills Amazing Camping! I would like to enquire about Lake View Camping. Adult: ₹2,000, Child: ₹1,200. Please share availability and booking details.",
     );
   }
 
   const selected = getPackage(packageId);
   return whatsappLink(
-    `Hello ARAHA HILLS! I would like to enquire about ${selected.name} (${packagePriceSummary(packageId)}). Please share availability, inclusions and booking details.`,
+    `Hello Ananthagirihills Amazing Camping! I would like to enquire about ${selected.name} (${packagePriceSummary(packageId)}). Please share availability, inclusions and booking details.`,
   );
 }
 
 export function genericEnquiryLink(topic: string): string {
   return whatsappLink(
-    `Hello ARAHA HILLS! I would like to know more about ${topic}. Please share the details.`,
+    `Hello Ananthagirihills Amazing Camping! I would like to know more about ${topic}. Please share the details.`,
   );
 }

@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { Mail, MessageCircle, Phone } from "lucide-react";
 import { BookingForm } from "@/components/booking/BookingForm";
 import { business } from "@/data/business";
@@ -30,7 +30,7 @@ export function FinalCta() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a
               href={whatsappLink(
-                "Hello ARAHA HILLS! I would like to enquire about camping. Please share availability, package inclusions and booking details.",
+                "Hello Ananthagirihills Amazing Camping! I would like to enquire about camping. Please share availability, package inclusions and booking details.",
               )}
               target="_blank"
               rel="noopener noreferrer"

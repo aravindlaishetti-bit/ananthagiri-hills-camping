@@ -1,4 +1,4 @@
-﻿import type { Metadata, Viewport } from "next";
+import type { Metadata, Viewport } from "next";
 import { Manrope, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | Ananthagiri Hills Camping",
   },
   description:
-    "Experience lakeside camping, outdoor games, rope activities and delicious meals at Ananthagiri Hills, Vikarabad. Explore camping packages starting at â‚¹2,000 per person and enquire directly on WhatsApp.",
+    "Experience lakeside camping, outdoor games, rope activities and delicious meals at Ananthagiri Hills, Vikarabad. Explore camping packages starting at ₹2,000 per person and enquire directly on WhatsApp.",
   keywords: [
     "Ananthagiri Hills camping",
     "Ananthagiri Hills camping price",

@@ -1,5 +1,5 @@
-﻿export function formatINR(amount: number): string {
-  return `â‚¹${amount.toLocaleString("en-IN")}`;
+export function formatINR(amount: number): string {
+  return `₹${amount.toLocaleString("en-IN")}`;
 }
 
 export function slugify(value: string): string {

@@ -1,4 +1,4 @@
-﻿import { business } from "@/data/business";
+import { business } from "@/data/business";
 import { getPackage } from "@/data/packages";
 import type { PackageId } from "@/types";
 
@@ -18,7 +18,7 @@ export function buildEnquiryMessage(enquiry: BookingEnquiry): string {
     "I would like to enquire about camping.",
     "",
     `Name: ${enquiry.name.trim()}`,
-    `Package: ${selected.name} (â‚¹${selected.price.toLocaleString("en-IN")} per person)`,
+    `Package: ${selected.name} (₹${selected.price.toLocaleString("en-IN")} per person)`,
     `Travel Date: ${enquiry.travelDate.trim() || "Not specified"}`,
     `Guests: ${enquiry.guests}`,
   ];
@@ -47,7 +47,7 @@ export function bookingWhatsappLink(enquiry: BookingEnquiry): string {
 
 export function packageWhatsappLink(packageId: PackageId): string {
   return whatsappLink(
-    `Hello Ananthagiri Hills Camping! I would like to enquire about ${getPackage(packageId).name} (â‚¹${getPackage(packageId).price.toLocaleString("en-IN")} per person). Please share availability, inclusions and booking details.`,
+    `Hello Ananthagiri Hills Camping! I would like to enquire about ${getPackage(packageId).name} (₹${getPackage(packageId).price.toLocaleString("en-IN")} per person). Please share availability, inclusions and booking details.`,
   );
 }
 

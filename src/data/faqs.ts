@@ -1,14 +1,14 @@
-﻿import type { FaqItem } from "@/types";
+import type { FaqItem } from "@/types";
 
 export const faqs: FaqItem[] = [
   {
     question: "What is the camping price at Ananthagiri Hills?",
     answer:
-      "Normal camping is â‚¹2,000 per person. The campsite team shares final inclusions and payment details during the WhatsApp enquiry.",
+      "Normal camping is ₹2,000 per person. The campsite team shares final inclusions and payment details during the WhatsApp enquiry.",
   },
   {
     question: "How much does New Year camping cost?",
-    answer: "New Year camping is â‚¹3,000 per person. Dates and availability are confirmed directly by the operator.",
+    answer: "New Year camping is ₹3,000 per person. Dates and availability are confirmed directly by the operator.",
   },
   {
     question: "Which activities are included in the normal camping package?",

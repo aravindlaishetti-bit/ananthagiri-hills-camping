@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from "next";
+﻿import type { Metadata, Viewport } from "next";
 import { Manrope, Playfair_Display } from "next/font/google";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Footer } from "@/components/layout/Footer";
@@ -69,6 +69,9 @@ export const metadata: Metadata = {
     images: ["/images/hero/campsite-hero.webp"],
   },
   robots: { index: true, follow: true },
+  verification: {
+    google: "QEveKWZP4kUtB8JCg9LEAMW2QAHkcVAP7zO8uFuH1T8",
+  },
 };
 
 export const viewport: Viewport = {
@@ -100,6 +103,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+
 
 
 

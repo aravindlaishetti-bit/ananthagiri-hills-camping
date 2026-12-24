@@ -1,33 +1,52 @@
 import type { Metadata } from "next";
 import { business } from "@/data/business";
-import { absoluteUrl } from "@/lib/jsonld";
+import {
+  absoluteUrl,
+  heroImage,
+  heroImageAlt,
+  heroImageHeight,
+  heroImageWidth,
+} from "@/lib/jsonld";
 
 interface PageMetadataInput {
   title: string;
   description: string;
   path?: string;
+  image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
 }
 
-export function createMetadata({ title, description, path = "/" }: PageMetadataInput): Metadata {
+export function createMetadata({
+  title,
+  description,
+  path = "/",
+  image = heroImage,
+  imageAlt = heroImageAlt,
+  imageWidth = heroImageWidth,
+  imageHeight = heroImageHeight,
+}: PageMetadataInput): Metadata {
   const url = absoluteUrl(path);
+  const ogImage = absoluteUrl(image);
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     openGraph: {
       type: "website",
       locale: "en_IN",
-      siteName: business.shortName,
+      siteName: business.name,
       title,
       description,
       url,
       images: [
         {
-          url: absoluteUrl("/images/hero/campsite-hero.webp"),
-          width: 1375,
-          height: 917,
-          alt: "Ananthagirihills Amazing Camping campsite in Ananthagiri Hills",
+          url: ogImage,
+          width: imageWidth,
+          height: imageHeight,
+          alt: imageAlt,
         },
       ],
     },
@@ -35,7 +54,7 @@ export function createMetadata({ title, description, path = "/" }: PageMetadataI
       card: "summary_large_image",
       title,
       description,
-      images: [absoluteUrl("/images/hero/campsite-hero.webp")],
+      images: [ogImage],
     },
     robots: { index: true, follow: true },
   };

@@ -50,22 +50,23 @@ export const business = {
 
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
   { label: "Packages", href: "/packages" },
+  { label: "About", href: "/about" },
   { label: "Activities", href: "/activities" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];
 
+export const bookNowMessage =
+  "Hello Ananthagirihills Amazing Camping! I would like to book my camping. Please share availability and details.";
+
 export const footerNav = [
   {
     title: "Explore",
     links: [
-      { label: "About us", href: "/about" },
       { label: "Camping packages", href: "/packages" },
-      { label: "Activities & adventures", href: "/activities" },
-      { label: "Food & dining", href: "/food" },
-      { label: "Camping experience", href: "/experience" },
+      { label: "About us", href: "/about" },
+      { label: "Activities & experience", href: "/activities" },
       { label: "Gallery", href: "/gallery" },
     ],
   },

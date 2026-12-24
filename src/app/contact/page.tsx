@@ -3,19 +3,25 @@ import { ArrowUpRight } from "lucide-react";
 import { BookingForm } from "@/components/booking/BookingForm";
 import { LocationSection } from "@/components/sections/LocationSection";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
+import { RelatedLinks } from "@/components/ui/RelatedLinks";
 import { business } from "@/data/business";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Contact & Directions | Ananthagiri Hills Camping";
+const pageDescription =
+  "Direct Ananthagiri Hills resort booking and camping enquiries on WhatsApp (+91 6305519393), phone or email. Get Google Maps directions to Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad, Telangana.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Contact Us",
-  description:
-    "Contact Ananthagirihills Amazing Camping on WhatsApp (+91 6305519393), phone or email. Get Google Maps directions to the campsite in Ananthagiri Hills, Vikarabad, Telangana, near Hyderabad.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/contact",
 });
 
 export default function ContactPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/contact" />
       <PageHero
         path="/contact"
         eyebrow="Contact us"
@@ -53,6 +59,13 @@ export default function ContactPage() {
           />
         </div>
       </section>
+      <RelatedLinks
+        title="Before you enquire"
+        links={[
+          { label: "Ananthagiri Hills camping packages & prices", href: "/packages" },
+          { label: "Frequently asked questions", href: "/faq" },
+        ]}
+      />
     </>
   );
 }

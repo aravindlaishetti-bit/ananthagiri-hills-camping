@@ -1,19 +1,24 @@
 ﻿import type { Metadata } from "next";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
 import { terms } from "@/data/policies";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Terms & Conditions | Ananthagirihills Amazing Camping";
+const pageDescription =
+  "Terms and conditions for Ananthagiri Hills camping enquiries and bookings at Ananthagirihills Amazing Camping, Vikarabad, Telangana.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Terms & Conditions",
-  description:
-    "Terms and conditions for camping enquiries and bookings at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/terms",
 });
 
 export default function TermsPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/terms" />
       <PageHero
         path="/terms"
         eyebrow="Legal"

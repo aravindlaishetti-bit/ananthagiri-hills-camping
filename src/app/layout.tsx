@@ -6,7 +6,7 @@ import { Header } from "@/components/layout/Header";
 import { WhatsAppButton } from "@/components/booking/WhatsAppButton";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { business } from "@/data/business";
-import { localBusinessSchema } from "@/lib/jsonld";
+import { heroImage, heroImageAlt, siteGraphSchema } from "@/lib/jsonld";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -23,50 +23,33 @@ const manrope = Manrope({
   display: "swap",
 });
 
+const defaultTitle = "Ananthagiri Hills Camping | Ananthagirihills Amazing Camping";
+const defaultDescription =
+  "Camping in Ananthagiri Hills, Vikarabad, Telangana with lake view tent stays, outdoor activities, meals and direct WhatsApp booking. Compare Ananthagiri Hills camping packages and prices.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
   title: {
-    default: "Ananthagirihills Amazing Camping | Lakeside Camping in Ananthagiri Hills, Vikarabad",
+    default: defaultTitle,
     template: "%s | Ananthagirihills Amazing Camping",
   },
-  description:
-    "Lakeside camping near Hyderabad at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad. Tent stays, outdoor games, rope activities and meals, with New Year Lakeside Camping 2027. Enquire directly on WhatsApp.",
-  keywords: [
-    "Ananthagirihills Amazing Camping",
-    "Ananthagiri Hills camping",
-    "camping near Hyderabad",
-    "lakeview camping near Hyderabad",
-    "camping in Vikarabad",
-    "Ananthagiri Hills adventure",
-    "tent camping in Ananthagiri Hills",
-    "budget camping near Hyderabad",
-    "New Year camping near Hyderabad",
-  ],
+  description: defaultDescription,
   applicationName: business.shortName,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: business.shortName,
-    title: "Ananthagirihills Amazing Camping | Lakeside Camping in Ananthagiri Hills, Vikarabad",
-    description:
-      "Lakeside camping near Hyderabad at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad. Tent stays, outdoor games, rope activities and meals. Enquire directly on WhatsApp.",
+    title: defaultTitle,
+    description: defaultDescription,
     url: "/",
-    images: [
-      {
-        url: "/images/hero/campsite-hero.webp",
-        width: 1375,
-        height: 917,
-        alt: "Ananthagirihills Amazing Camping campsite in Ananthagiri Hills",
-      },
-    ],
+    images: [{ url: heroImage, width: 1182, height: 665, alt: heroImageAlt }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ananthagirihills Amazing Camping | Lakeside Camping & Resort Experiences Near Hyderabad",
-    description:
-      "Lakeside camping near Hyderabad at Ananthagirihills Amazing Camping, Ananthagiri Hills, Vikarabad. Enquire directly on WhatsApp.",
-    images: ["/images/hero/campsite-hero.webp"],
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [heroImage],
   },
   robots: { index: true, follow: true },
   verification: {
@@ -85,7 +68,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${playfair.variable} ${manrope.variable}`}>
       <body>
-        <JsonLd id="local-business-schema" data={localBusinessSchema()} />
+        <JsonLd id="site-schema" data={siteGraphSchema()} />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-12 focus:z-[80] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-paper"

@@ -35,7 +35,7 @@ export function LocationSection() {
         <SectionHeading
           eyebrow="Location & directions"
           title={<>Find us in the heart of Ananthagiri Hills.</>}
-          description="Use the verified Google Maps link below to reach the campsite in Vikarabad, Telangana."
+          description="Camping in Ananthagiri Hills, Vikarabad, Telangana, near Hyderabad. Use the Google Maps directions link below to reach the campsite."
         />
 
         <div className="mt-12 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">

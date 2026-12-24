@@ -56,7 +56,7 @@ All repeatable business information is centralised in `src/data/`.
 | Dinner menu options, breakfast items and meal timings | `src/data/meals.ts` |
 | Itinerary timings and disclaimer | `src/data/itinerary.ts` |
 | Gallery images, captions and categories | `src/data/gallery.ts` |
-| Videos (currently empty) | `src/data/videos.ts` |
+| Videos and poster images | `src/data/videos.ts` |
 | FAQs | `src/data/faqs.ts` |
 | Booking, cancellation, privacy and terms content | `src/data/policies.ts` |
 | Safety information | `src/data/safety.ts` |
@@ -101,7 +101,7 @@ Optimised WebP copies live in `public/images/`. Replace a file with the same fil
 }
 ```
 
-Videos use `preload="none"` and load only after the play button is pressed. No video is autoplayed.
+Videos play muted when at least 60% visible (only one at a time) and pause when scrolled away; sound and manual play controls are available.
 
 ## 5. WhatsApp booking flow
 
@@ -115,15 +115,15 @@ Videos use `preload="none"` and load only after the play button is pressed. No v
 
 ## 6. Pages
 
-Home, About, Camping Packages, Activities & Adventures, Food & Dining, Gallery, Camping Experience / Itinerary, FAQs, Contact, Privacy Policy, Terms & Conditions, Booking & Cancellation Policy and Safety Information.
+Home, About, Camping Packages, Activities & Experience (activities, menus and itinerary), Gallery, FAQs, Contact, Privacy Policy, Terms & Conditions, Booking & Cancellation Policy and Safety Information. `/food` and `/experience` redirect permanently to `/activities#food` and `/activities#experience`.
 
 ## 7. SEO / AEO / GEO implementation
 
 - Unique titles, descriptions and absolute canonical URLs per page, derived from `business.siteUrl`.
-- Open Graph and Twitter metadata with absolute URLs.
-- `sitemap.xml` and `robots.txt` pointing to the production domain.
+- Open Graph and Twitter metadata with absolute URLs and an existing hero image.
+- `sitemap.xml` and `robots.txt` pointing to the production domain, with a stable `<lastmod>` updated only when content changes.
 - Semantic landmarks, single H1 per page, descriptive alt text, heading hierarchy and breadcrumbs.
-- One `Campground` (Schema.org LocalBusiness subtype) entity in the root layout, `Service`/`Offer` package list on the homepage, `FAQPage` on `/faq` and `BreadcrumbList` on subpages. No duplicate or fabricated ratings, reviews, awards, coordinates or street address.
+- One `@graph` in the root layout for `Organization`, `WebSite` and `Campground` (Schema.org LocalBusiness subtype), a `WebPage` on each route, a `Service`/`Offer` package list on the homepage, `FAQPage` on `/faq` only and `BreadcrumbList` on subpages. No duplicate or fabricated ratings, reviews, awards, coordinates or street address.
 - Direct, factual question-based FAQ answers for search and answer engines.
 - Consistent business name, Ananthagiri Hills/Vikarabad location, contact details and package pricing across all pages.
 - Next.js Image with AVIF/WebP, responsive sizes, priority only for hero imagery, lazy loading below the fold.
@@ -143,8 +143,8 @@ Executed on the production build:
 
 - `npm run typecheck` — passed.
 - `npm run lint` — passed.
-- `npm run build` — passed, 18 static routes generated.
-- All 13 public routes returned HTTP 200.
+- `npm run build` — passed, 17 static routes generated.
+- All 11 public routes returned HTTP 200.
 - All internal links checked (15 unique links) returned HTTP 200.
 - Sitemap and robots.txt verified.
 - Titles, descriptions and canonical URLs verified on every page.
@@ -155,9 +155,9 @@ Executed on the production build:
 - Booking form validation verified.
 - Pre-filled WhatsApp message verified: name, package, date and guest count are encoded correctly.
 - Mobile menu and gallery lightbox verified.
-- Server-rendered JSON-LD scripts parsed successfully (`Campground`, `Service`/`Offer`, `FAQPage`, `BreadcrumbList`) with no duplicate schemas.
+- Server-rendered JSON-LD scripts parsed successfully (`Organization`, `WebSite`, `Campground`, `WebPage`, `Service`/`Offer`, `FAQPage`, `BreadcrumbList`) with no duplicate `@id` within any page.
 - Canonical, Open Graph and Twitter URLs, sitemap and robots.txt all use `https://www.ananthagirihillsamazingcamping.com`.
-- 36 images on home, 22 on gallery, 4 on packages and 8 on about: zero broken images.
+- 46 unique rendered image URLs checked across all routes: zero broken images.
 - No browser console errors.
 
 ## 10. Pending client confirmations

@@ -90,7 +90,7 @@ export interface Meal {
 export interface ItineraryStop {
   time: string;
   title: string;
-  detail: string;
+  detail?: string;
 }
 
 export interface ItineraryDay {

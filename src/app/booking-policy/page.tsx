@@ -2,13 +2,18 @@ import type { Metadata } from "next";
 import { Info } from "lucide-react";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
+import { RelatedLinks } from "@/components/ui/RelatedLinks";
 import { bookingPolicy, bookingPolicyStatus } from "@/data/policies";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Camping Booking & Cancellation Policy | Ananthagiri Hills";
+const pageDescription =
+  "Reference booking and cancellation information for Ananthagiri Hills camping at Ananthagirihills Amazing Camping, Vikarabad. Older terms are pending reconfirmation by the campsite team.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Booking & Cancellation Policy",
-  description:
-    "Reference booking and cancellation information for Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad. Older terms are pending reconfirmation by the campsite team.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/booking-policy",
 });
 
@@ -22,6 +27,7 @@ const points = [
 export default function BookingPolicyPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/booking-policy" />
       <PageHero
         path="/booking-policy"
         eyebrow="Booking information"
@@ -53,6 +59,12 @@ export default function BookingPolicyPage() {
           <p className="mt-8 border-t border-ink pt-6 text-xs leading-6 text-ink/60">{bookingPolicy.note}</p>
         </div>
       </section>
+      <RelatedLinks
+        links={[
+          { label: "Ananthagiri Hills camping FAQs", href: "/faq" },
+          { label: "Camping packages & prices", href: "/packages" },
+        ]}
+      />
       <FinalCta />
     </>
   );

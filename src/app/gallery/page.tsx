@@ -2,19 +2,25 @@
 import { FinalCta } from "@/components/sections/FinalCta";
 import { GallerySection } from "@/components/sections/GallerySection";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
+import { RelatedLinks } from "@/components/ui/RelatedLinks";
 import { VideoSection } from "@/components/sections/VideoSection";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Ananthagiri Hills Camping Photos & Videos";
+const pageDescription =
+  "Browse Ananthagiri Hills camping photos and videos from Ananthagirihills Amazing Camping in Vikarabad — tent stays, lake view surroundings, outdoor activities, food and bonfire evenings.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Photo & Video Gallery",
-  description:
-    "Browse campsite photographs from Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — tents, nature, outdoor activities, food and bonfire evenings.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/gallery",
 });
 
 export default function GalleryPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/gallery" />
       <PageHero
         path="/gallery"
         eyebrow="Experience gallery"
@@ -26,6 +32,13 @@ export default function GalleryPage() {
       />
       <GallerySection />
       <VideoSection />
+      <RelatedLinks
+        title="Plan your visit"
+        links={[
+          { label: "Ananthagiri Hills camping activities", href: "/activities" },
+          { label: "Camping packages & prices", href: "/packages" },
+        ]}
+      />
       <FinalCta />
     </>
   );

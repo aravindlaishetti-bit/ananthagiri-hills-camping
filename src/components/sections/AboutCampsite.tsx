@@ -31,8 +31,8 @@ export function AboutCampsite() {
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-7 text-ink/60">
-            Discover a refreshing outdoor escape surrounded by the natural
-            beauty of Ananthagiri Hills.
+            Tent camping in Ananthagiri Hills, Vikarabad, Telangana — close to
+            nature, with lake view surroundings and direct WhatsApp booking.
           </p>
         </div>
 
@@ -72,9 +72,11 @@ export function AboutCampsite() {
               </h3>
 
               <p className="mt-6 text-sm leading-7 text-ink/65 sm:text-base sm:leading-8">
-                Experience the beauty of Ananthagiri Hills through nature-focused
-                camping. Enjoy scenic surroundings, tent stays, outdoor games,
-                adventure activities and delicious meals.
+                Ananthagirihills Amazing Camping is a nature-focused Ananthagiri
+                Hills stay in Vikarabad, near Hyderabad. Choose a Lake View or
+                Normal camping package with outdoor games, rope activities and
+                meals, then confirm your dates and inclusions directly with the
+                campsite team on WhatsApp.
               </p>
 
               <div className="mt-9 grid grid-cols-1 gap-3 sm:grid-cols-2">

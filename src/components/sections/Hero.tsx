@@ -56,7 +56,7 @@ export function Hero() {
   return (
     <section className="relative isolate flex min-h-[calc(100svh-36px)] items-center overflow-hidden bg-[#171717] px-6 pb-16 pt-28 sm:px-10 sm:pb-20 sm:pt-32 lg:px-16 lg:pb-24 lg:pt-36">
       <Image
-        src="/images/hero/Homepage1hills.png"
+        src="/images/hero/ananthagiri-hills-lakeside-campsite-hero.png"
         alt="Ananthagirihills Amazing Camping campsite surrounded by nature in Ananthagiri Hills"
         fill
         priority
@@ -82,21 +82,21 @@ export function Hero() {
             Heaven Lakeside Views &amp; Resort Experiences
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center justify-center gap-4 sm:mt-8">
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:mt-8 sm:gap-4">
             <a
               href={whatsappLink(bookingMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-13 items-center justify-center bg-white px-7 text-[9px] font-semibold uppercase tracking-[0.15em] text-[#171717] transition-colors hover:bg-white/90"
+              className="inline-flex min-h-12 items-center justify-center bg-white px-7 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#171717] transition-colors hover:bg-white/90 sm:text-xs"
             >
               Enquire on WhatsApp
             </a>
 
             <Link
-              href="/gallery"
-              className="inline-flex min-h-13 items-center justify-center border border-white/65 bg-black/10 px-5 text-[9px] font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#171717]"
+              href="/#packages"
+              className="inline-flex min-h-12 items-center justify-center border border-white/65 bg-black/10 px-6 text-[11px] font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-[#171717] sm:text-xs"
             >
-              Explore stories
+              View packages
             </Link>
           </div>
 
@@ -122,7 +122,7 @@ export function Hero() {
             </div>
 
             <p className="mt-2 text-center text-[9px] uppercase tracking-[0.16em] text-white/75">
-              Welcoming 2027 Â· January 1
+              Welcoming 2027 January 1
             </p>
           </div>
         </div>

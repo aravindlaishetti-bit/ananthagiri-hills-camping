@@ -581,7 +581,7 @@ export function PackagesSection() {
               Choose your camping experience.
             </h2>
             <p className="mt-4 text-sm text-[#171717]/60">
-              From a special New Year lakeside celebration to relaxed camping stays at Ananthagirihills Amazing Camping.
+              Compare Ananthagiri Hills camping packages and prices — from Lake View camping with activities and meals to relaxed tent stays and New Year lakeside celebration.
             </p>
           </div>
 

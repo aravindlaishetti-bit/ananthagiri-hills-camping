@@ -3,21 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
-import { business, mainNav } from "@/data/business";
+import { Menu, MessageCircle, X } from "lucide-react";
+import { bookNowMessage, business, mainNav } from "@/data/business";
 import { whatsappLink } from "@/lib/whatsapp";
 
 const topOffset = business.announcement.enabled ? "top-9" : "top-0";
 
-const mobileNav = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Packages", href: "/packages" },
-  { label: "Activities", href: "/activities" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "Contact", href: "/contact" },
-];
-
+// Ordered to match the homepage document flow for accurate scroll-spy.
 const sectionMap: Record<string, string> = {
   Home: "home",
   About: "about-campsite",
@@ -27,8 +19,7 @@ const sectionMap: Record<string, string> = {
   Contact: "location",
 };
 
-const bookingMessage =
-  "Hello Ananthagirihills Amazing Camping! I would like to book my camping. Please share availability and details.";
+const bookNowHref = whatsappLink(bookNowMessage);
 
 export function Header() {
   const pathname = usePathname();
@@ -119,7 +110,7 @@ export function Header() {
         </Link>
 
         <nav
-          className="ml-auto hidden items-center gap-6 lg:flex xl:gap-8"
+          className="ml-auto hidden items-center gap-4 lg:flex xl:gap-7"
           aria-label="Primary navigation"
         >
           {mainNav.map((item) => {
@@ -129,7 +120,7 @@ export function Header() {
               <Link
                 key={item.href}
                 href={getHref(item.label, item.href)}
-                className={`relative whitespace-nowrap py-2 text-[0.76rem] font-semibold tracking-[0.08em] transition-colors ${
+                className={`relative whitespace-nowrap py-2 text-[0.72rem] font-semibold tracking-[0.07em] transition-colors xl:text-[0.76rem] ${
                   overlayMode
                     ? "text-white/90 hover:text-white"
                     : "text-[#171717]/75 hover:text-[#171717]"
@@ -147,22 +138,23 @@ export function Header() {
               </Link>
             );
           })}
-        </nav>
 
-        <div className="flex shrink-0 items-center gap-2">
           <a
-            href={whatsappLink(bookingMessage)}
+            href={bookNowHref}
             target="_blank"
             rel="noopener noreferrer"
-            className={`hidden min-h-[2.6rem] items-center border px-5 text-[0.7rem] font-semibold uppercase tracking-[0.12em] transition-all sm:inline-flex ${
+            className={`inline-flex min-h-[2.65rem] shrink-0 items-center gap-2 px-4 text-[0.7rem] font-semibold uppercase tracking-[0.12em] transition-colors xl:px-5 ${
               overlayMode
-                ? "border-white/70 text-white hover:bg-white hover:text-[#171717]"
-                : "border-[#171717] bg-[#171717] text-white hover:bg-[#333333]"
+                ? "bg-white text-[#171717] hover:bg-white/90"
+                : "bg-[#171717] text-white hover:bg-[#333333]"
             }`}
           >
-            Book your camping
+            <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+            Book Now
           </a>
+        </nav>
 
+        <div className="flex shrink-0 items-center gap-2 lg:hidden">
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
@@ -193,7 +185,7 @@ export function Header() {
               Ananthagirihills Amazing Camping
             </div>
 
-            {mobileNav.map((item) => {
+            {mainNav.map((item) => {
               const active = isActive(item.label, item.href);
 
               return (
@@ -201,7 +193,7 @@ export function Header() {
                   key={item.href}
                   href={getHref(item.label, item.href)}
                   onClick={() => setOpen(false)}
-                  className={`border-b border-[#171717]/10 py-4 font-body text-lg font-semibold transition-colors ${
+                  className={`border-b border-[#171717]/10 py-3.5 font-body text-lg font-semibold transition-colors ${
                     active
                       ? "text-[#171717] underline underline-offset-8"
                       : "text-[#171717]/70 hover:text-[#171717]"
@@ -212,17 +204,18 @@ export function Header() {
                 </Link>
               );
             })}
-          </div>
 
-          <a
-            href={whatsappLink(bookingMessage)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-3 flex min-h-12 shrink-0 items-center justify-center border border-[#171717] bg-[#171717] px-5 text-sm font-semibold uppercase tracking-[0.12em] text-white shadow-md transition-colors hover:bg-[#333333]"
-            onClick={() => setOpen(false)}
-          >
-            Book Your Camping
-          </a>
+            <a
+              href={bookNowHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-h-12 shrink-0 items-center justify-center gap-2 bg-[#171717] px-5 text-sm font-semibold uppercase tracking-[0.12em] text-white shadow-md transition-colors hover:bg-[#333333]"
+              onClick={() => setOpen(false)}
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              Book Now
+            </a>
+          </div>
         </nav>
       )}
     </header>

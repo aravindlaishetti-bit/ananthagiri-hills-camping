@@ -14,8 +14,8 @@ export function Footer() {
               Ananthagirihills Amazing Camping
             </p>
             <p className="mt-4 max-w-sm text-sm leading-7 text-ink/65">
-              A nature-focused camping experience in Vikarabad, Telangana â€” lakeside surroundings, outdoor games,
-              rope activities, food and evenings under the stars.
+              Lake view tent camping in Ananthagiri Hills, Vikarabad, Telangana - outdoor games, rope activities,
+              meals and direct WhatsApp booking.
             </p>
             <a
               href={whatsappLink(
@@ -79,7 +79,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-ink pt-7 text-xs text-ink/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Â© {new Date().getFullYear()} {business.name}. All rights reserved.
+            &copy; {new Date().getFullYear()} {business.name}. All rights reserved.
           </p>
           <p>
             Designed &amp; Developed by{" "}
@@ -97,6 +97,8 @@ export function Footer() {
     </footer>
   );
 }
+
+
 
 
 

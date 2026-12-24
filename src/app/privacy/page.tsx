@@ -1,19 +1,24 @@
 import type { Metadata } from "next";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
 import { privacySections } from "@/data/policies";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Privacy Policy | Ananthagirihills Amazing Camping";
+const pageDescription =
+  "How camping enquiry information is handled on the Ananthagirihills Amazing Camping website in Ananthagiri Hills, Vikarabad, Telangana.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Privacy Policy",
-  description:
-    "How enquiry information is handled on the Ananthagirihills Amazing Camping website in Ananthagiri Hills, Vikarabad.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/privacy",
 });
 
 export default function PrivacyPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/privacy" />
       <PageHero
         path="/privacy"
         eyebrow="Legal"

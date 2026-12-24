@@ -2,19 +2,25 @@
 import { TriangleExclamationPoint } from "lucide-react";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
+import { RelatedLinks } from "@/components/ui/RelatedLinks";
 import { safetyItems, safetyStatus } from "@/data/safety";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Camping Safety & Guest Information | Ananthagiri Hills";
+const pageDescription =
+  "Safety information for camping at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — supervision, lake safety, personal belongings, washrooms and health disclosures.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Safety & Important Information",
-  description:
-    "Important safety information for camping at Ananthagirihills Amazing Camping in Ananthagiri Hills, Vikarabad — supervision, lake safety, personal belongings and health disclosures.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/safety",
 });
 
 export default function SafetyPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/safety" />
       <PageHero
         path="/safety"
         eyebrow="Guest information"
@@ -41,6 +47,12 @@ export default function SafetyPage() {
           </ul>
         </div>
       </section>
+      <RelatedLinks
+        links={[
+          { label: "Ananthagiri Hills camping FAQs", href: "/faq" },
+          { label: "Activities & experience", href: "/activities" },
+        ]}
+      />
       <FinalCta />
     </>
   );

@@ -2,7 +2,7 @@
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Page Not Found",
+  title: "Page Not Found | Ananthagirihills Amazing Camping",
   robots: { index: false, follow: true },
 };
 

@@ -1,16 +1,17 @@
 ﻿import type { MetadataRoute } from "next";
 import { business } from "@/data/business";
 
+// Update this date when page content changes so <lastmod> reflects real updates.
+const lastContentUpdate = new Date("2026-12-24T00:00:00+05:30");
+
 const paths = [
   "/",
-  "/about",
   "/packages",
+  "/about",
   "/activities",
-  "/food",
   "/gallery",
-  "/experience",
-  "/faq",
   "/contact",
+  "/faq",
   "/privacy",
   "/terms",
   "/booking-policy",
@@ -18,12 +19,20 @@ const paths = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   return paths.map((path) => ({
     url: new URL(path, business.siteUrl).toString(),
-    lastModified,
-    changeFrequency: path === "/" ? "weekly" : "monthly",
-    priority: path === "/" ? 1 : path === "/packages" || path === "/contact" ? 0.8 : 0.6,
+    lastModified: lastContentUpdate,
+    changeFrequency:
+      path === "/" || path === "/packages" || path === "/activities"
+        ? "weekly"
+        : "monthly",
+    priority:
+      path === "/"
+        ? 1
+        : path === "/packages" || path === "/activities" || path === "/contact" || path === "/faq"
+          ? 0.8
+          : path === "/about" || path === "/gallery"
+            ? 0.7
+            : 0.5,
   }));
 }
-

@@ -6,7 +6,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 01",
     description: "Take a look at the experiences and atmosphere of Ananthagirihills Amazing Camping.",
     poster: "/images/gallery/campsite-moment-02.webp",
-    posterAlt: "Outdoor campsite experience",
+    posterAlt: "Outdoor camping experience at Ananthagirihills Amazing Camping in Ananthagiri Hills",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid1.mp4", type: "video/mp4" }],
@@ -16,7 +16,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 02",
     description: "Discover more moments from the campsite and its surroundings.",
     poster: "/images/gallery/campsite-moment-04.webp",
-    posterAlt: "Guests enjoying outdoor activities",
+    posterAlt: "Guests enjoying outdoor activities at the Ananthagiri Hills campsite",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid2.mp4", type: "video/mp4" }],
@@ -26,7 +26,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 03",
     description: "Experience the outdoor atmosphere of a stay at Ananthagirihills Amazing Camping.",
     poster: "/images/gallery/campsite-moment-05.webp",
-    posterAlt: "Campsite dining experience",
+    posterAlt: "Dining at the Ananthagirihills Amazing Camping campsite in Ananthagiri Hills",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid3.mp4", type: "video/mp4" }],
@@ -36,7 +36,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 04",
     description: "A glimpse into the campsite experience.",
     poster: "/images/gallery/campsite-moment-07.webp",
-    posterAlt: "Outdoor adventure at the campsite",
+    posterAlt: "Outdoor adventure activity at Ananthagirihills Amazing Camping, Ananthagiri Hills",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid4.mp4", type: "video/mp4" }],
@@ -56,7 +56,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 06",
     description: "More memories from the Ananthagirihills Amazing Camping experience.",
     poster: "/images/gallery/campsite-moment-11.webp",
-    posterAlt: "Camping experience",
+    posterAlt: "Camping moment at Ananthagirihills Amazing Camping in Ananthagiri Hills",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid6.mp4", type: "video/mp4" }],
@@ -66,7 +66,7 @@ export const videoItems: VideoItem[] = [
     title: "Camping Moments 07",
     description: "See another glimpse of the campsite and its outdoor experiences.",
     poster: "/images/gallery/campsite-moment-17.webp",
-    posterAlt: "Campsite outdoor experience",
+    posterAlt: "Campsite outdoor experience in the Ananthagiri Hills surroundings",
     posterWidth: 1200,
     posterHeight: 800,
     sources: [{ src: "/videos/vid7.mp4", type: "video/mp4" }],
@@ -84,4 +84,4 @@ export const videoItems: VideoItem[] = [
 ];
 
 export const videoNote =
-  "Explore the camping experiences at Ananthagirihills Amazing Camping.";
+  "Explore Ananthagiri Hills camping experiences at Ananthagirihills Amazing Camping.";

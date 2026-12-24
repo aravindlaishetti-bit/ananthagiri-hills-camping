@@ -3,20 +3,26 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHero } from "@/components/ui/PageHero";
+import { PageSchemas } from "@/components/ui/PageSchemas";
+import { RelatedLinks } from "@/components/ui/RelatedLinks";
 import { faqs } from "@/data/faqs";
 import { faqSchema } from "@/lib/jsonld";
 import { createMetadata } from "@/lib/metadata";
 
+const pageTitle = "Ananthagiri Hills Camping FAQs, Prices & Booking";
+const pageDescription =
+  "Answers about Ananthagiri Hills camping prices, packages with activities, food, timings, washrooms, sunrise views, weekend stays, directions and WhatsApp booking in Vikarabad, Telangana.";
+
 export const metadata: Metadata = createMetadata({
-  title: "Frequently Asked Questions",
-  description:
-    "Answers about camping prices, included activities, paid extras, meals, timings, washrooms, safety and WhatsApp booking at Ananthagirihills Amazing Camping, Ananthagiri Hills, Vikarabad.",
+  title: pageTitle,
+  description: pageDescription,
   path: "/faq",
 });
 
 export default function FaqPage() {
   return (
     <>
+      <PageSchemas title={pageTitle} description={pageDescription} path="/faq" />
       <JsonLd id="faq-schema" data={faqSchema(faqs)} />
       <PageHero
         path="/faq"
@@ -28,6 +34,13 @@ export default function FaqPage() {
         crumbs={[{ label: "FAQs" }]}
       />
       <FaqSection />
+      <RelatedLinks
+        title="Ready to plan?"
+        links={[
+          { label: "Compare camping packages & prices", href: "/packages" },
+          { label: "Contact & Google Maps directions", href: "/contact" },
+        ]}
+      />
       <FinalCta />
     </>
   );

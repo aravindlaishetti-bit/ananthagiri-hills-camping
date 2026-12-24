@@ -1,8 +1,7 @@
-﻿
-import type { Meal } from "@/types";
+﻿import type { Meal } from "@/types";
 
 export const mealNote =
-  "The final menu may vary depending on the selected package and date. Please confirm the available meals with the campsite team before booking. Buffet availability is not guaranteed.";
+  "Menu may vary depending on the selected package and date. Confirm with the campsite team.";
 
 export const meals: Meal[] = [
   {
@@ -29,13 +28,15 @@ export const meals: Meal[] = [
         ],
       },
     ],
-    note: "Please confirm the final dinner menu with the campsite team.",
   },
   {
     id: "breakfast",
     name: "Breakfast",
     timing: "8:30 AM – 10:00 AM",
     items: ["Idli", "Vada", "Puri", "Upma", "Poha"],
-    note: "Final breakfast items are confirmed by the operator for your selected date.",
+    image: "/images/gallery/campsite-moment-05.webp",
+    imageAlt: "Food served at the Ananthagiri Hills campsite",
+    imageWidth: 1200,
+    imageHeight: 800,
   },
 ];

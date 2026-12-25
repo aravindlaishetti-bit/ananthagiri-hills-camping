@@ -19,7 +19,7 @@ import { createMetadata } from "@/lib/metadata";
 
 const pageTitle = "Ananthagiri Hills Camping | Ananthagirihills Amazing Camping";
 const pageDescription =
-  "Camping in Ananthagiri Hills, Vikarabad, Telangana with lake view tent stays, outdoor activities, meals and direct WhatsApp booking. Compare Ananthagiri Hills camping packages and prices.";
+  "Enjoy Ananthagiri Hills camping in Vikarabad with lake view stays, outdoor activities, meals and easy WhatsApp booking.";
 
 export const metadata: Metadata = createMetadata({
   title: pageTitle,
@@ -49,3 +49,4 @@ export default function HomePage() {
     </>
   );
 }
+

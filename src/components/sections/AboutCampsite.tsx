@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Fish, Flame, TentTree, Trees } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const highlights = [
   { icon: Trees, label: "Nature-focused camping" },

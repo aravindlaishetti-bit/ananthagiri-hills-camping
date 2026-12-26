@@ -13,7 +13,7 @@ export const campingPackages: CampingPackage[] = [
   {
     id: "new-year",
     name: "New Year Lakeside Camping",
-    price: 2699,
+    price: 2499,
     priceLabel: "Per person",
     description:
       "Welcome 2027 with an unforgettable lakeside camping experience, surrounded by beautiful nature, exciting activities, delicious food and memorable moments.",
@@ -83,7 +83,7 @@ export const campingPackages: CampingPackage[] = [
   {
     id: "new-year-grand",
     name: "New Year Ananthagiri Hills Package",
-    price: 2800,
+    price: 2599,
     priceLabel: "Per person",
     description:
       "Celebrate New Year with camping, bonfire, buffet meals and scenic hill views.",
@@ -186,9 +186,7 @@ export const packageOptions = campingPackages.map((item) => ({
       ? `${item.name} - ₹1,600 adult / ₹900 child`
       : item.id === "normal"
         ? `${item.name} - ₹2,000 adult / ₹1,200 child`
-        : item.id === "new-year"
-          ? `${item.name} - ₹2,699 per person`
-          : `${item.name} - ₹${item.price.toLocaleString("en-IN")} per person`,
+        : `${item.name} - ₹${item.price.toLocaleString("en-IN")} per person`,
 }));
 
 export function formatInr(amount: number) {

@@ -33,6 +33,7 @@ function VideoCard({
   onHidden,
   onNativePlay,
 }: VideoCardProps) {
+  const [shouldLoad, setShouldLoad] = useState(false);
   const [hasStarted, setHasStarted] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -111,12 +112,13 @@ function VideoCard({
     if (!video.paused) {
       video.pause();
     }
-  }, [activationSource, isActive, startPlayback]);
+  }, [activationSource, isActive, shouldLoad, startPlayback]);
 
   const handleManualPlay = () => {
+    // Load the video source only after the visitor asks to play it.
+    setShouldLoad(true);
     setHasStarted(true);
     onManualPlay(item.id);
-    startPlayback(true);
   };
 
   const handleSoundToggle = () => {
@@ -146,29 +148,31 @@ function VideoCard({
           />
         )}
 
-        <video
-          ref={videoRef}
-          className={`absolute inset-0 h-full w-full bg-black object-contain ${
-            hasStarted ? "opacity-100" : "pointer-events-none opacity-0"
-          }`}
-          controls={hasStarted}
-          playsInline
-          preload="metadata"
-          // No poster attribute: once playback starts, only the real video frame is shown.
-          onPlay={() => {
-            setHasStarted(true);
-            setIsMuted(videoRef.current?.muted ?? true);
-            onNativePlay(item.id);
-          }}
-          onVolumeChange={() => {
-            setIsMuted(videoRef.current?.muted ?? true);
-          }}
-        >
-          {item.sources.map((source) => (
-            <source key={source.src} src={source.src} type={source.type} />
-          ))}
-          Your browser does not support embedded video.
-        </video>
+        {shouldLoad ? (
+          <video
+            ref={videoRef}
+            className={`absolute inset-0 h-full w-full bg-black object-contain ${
+              hasStarted ? "opacity-100" : "pointer-events-none opacity-0"
+            }`}
+            controls={hasStarted}
+            playsInline
+            preload="auto"
+            // No poster attribute: once playback starts, only the real video frame is shown.
+            onPlay={() => {
+              setHasStarted(true);
+              setIsMuted(videoRef.current?.muted ?? true);
+              onNativePlay(item.id);
+            }}
+            onVolumeChange={() => {
+              setIsMuted(videoRef.current?.muted ?? true);
+            }}
+          >
+            {item.sources.map((source) => (
+              <source key={source.src} src={source.src} type={source.type} />
+            ))}
+            Your browser does not support embedded video.
+          </video>
+        ) : null}
 
         {!hasStarted && (
           <button
@@ -291,7 +295,7 @@ export function VideoSection() {
         <SectionHeading
           eyebrow="Video experiences"
           title={<>See the camping story unfold.</>}
-          description="Videos play when they come into view and pause when you scroll away, so you can browse the moments comfortably."
+          description="Click any video to load and play it. Videos pause when you scroll away, so you can browse the moments comfortably."
         />
 
         {videoItems.length > 0 ? (

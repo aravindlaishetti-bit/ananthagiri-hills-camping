@@ -10,7 +10,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 
 const pageTitle = "Ananthagiri Hills Camping Packages & Prices";
 const pageDescription =
-  "Compare Ananthagiri Hills camping packages and prices, including Ananthagiri Hills lake view camping (₹2,000 adult / ₹1,200 child), Normal Camping (₹1,600 / ₹900) and New Year Lakeside Camping 2027 (₹2,699). Enquire on WhatsApp.";
+  "Compare Ananthagiri Hills camping packages and prices, including Ananthagiri Hills lake view camping (₹2,000 adult / ₹1,200 child), Normal Camping (₹1,600 / ₹900) and New Year Lakeside Camping 2027 (₹2,499). Enquire on WhatsApp.";
 
 export const metadata: Metadata = createMetadata({
   title: pageTitle,

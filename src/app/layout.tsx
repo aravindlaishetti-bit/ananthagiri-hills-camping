@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { WhatsAppButton } from "@/components/booking/WhatsAppButton";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { Snowfall } from "@/components/ui/Snowfall";
 import { business } from "@/data/business";
 import { heroImage, heroImageAlt, siteGraphSchema } from "@/lib/jsonld";
 import "./globals.css";
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </main>
         <Footer />
         <WhatsAppButton />
+        <Snowfall />
       </body>
     </html>
   );

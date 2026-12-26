@@ -4,17 +4,17 @@ export const faqs: FaqItem[] = [
   {
     question: "What is the camping price at Ananthagiri Hills?",
     answer:
-      "Normal Camping is ₹1,600 per adult and ₹900 per child. Lake View Camping is ₹2,000 per adult and ₹1,200 per child. New Year Lakeside Camping 2027 is ₹2,699 per person. Final inclusions and payment details are confirmed by the campsite team during your WhatsApp enquiry.",
+      "Normal Camping is ₹1,600 per adult and ₹900 per child. Lake View Camping is ₹2,000 per adult and ₹1,200 per child. New Year Lakeside Camping 2027 is ₹2,499 per person. Final inclusions and payment details are confirmed by the campsite team during your WhatsApp enquiry.",
   },
   {
     question: "How much does New Year camping cost?",
     answer:
-      "New Year Lakeside Camping 2027 at Ananthagirihills Amazing Camping is ₹2,699 per person. Child pricing, dates and availability are confirmed directly by the campsite team. Other New Year package options are listed on the camping packages page.",
+      "New Year Lakeside Camping 2027 at Ananthagirihills Amazing Camping is ₹2,499 per person and New Year Ananthagiri Hills Package is ₹2,599 per person. Child pricing, dates and availability are confirmed directly by the campsite team.",
   },
   {
     question: "Which Ananthagiri Hills camping package includes activities and meals?",
     answer:
-      "Lake View Camping (₹2,000 per adult, ₹1,200 per child) includes tent stay, box cricket, volleyball, rope activities, hi-tea, dinner and breakfast. New Year Lakeside Camping 2027 (₹2,699 per person) includes tent stay, dinner, breakfast and veg starters. Check each package on the camping packages page, or confirm the final list on WhatsApp for your date.",
+      "Lake View Camping (₹2,000 per adult, ₹1,200 per child) includes tent stay, box cricket, volleyball, rope activities, hi-tea, dinner and breakfast. New Year Lakeside Camping 2027 (₹2,499 per person) includes tent stay, dinner, breakfast and veg starters. Check each package on the camping packages page, or confirm the final list on WhatsApp for your date.",
   },
   {
     question: "Which activities are included with camping?",

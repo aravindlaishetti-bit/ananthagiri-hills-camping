@@ -4,6 +4,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { NewYearOfferBadge } from "@/components/ui/NewYearOfferBadge";
 import { whatsappLink } from "@/lib/whatsapp";
 
 const bookingMessage =
@@ -69,7 +70,11 @@ export function Hero() {
 
       <div className="relative z-20 mx-auto flex w-full max-w-[84rem] items-center justify-center">
         <div className="w-full max-w-[52rem] text-center text-white">
-<h1 className="mx-auto max-w-[52rem] font-display text-4xl font-medium leading-[1.06] tracking-[-0.045em] text-white sm:text-5xl lg:text-6xl">
+          <div className="mb-6 flex justify-center sm:mb-7">
+            <NewYearOfferBadge />
+          </div>
+
+          <h1 className="mx-auto max-w-[52rem] font-display text-4xl font-medium leading-[1.06] tracking-[-0.045em] text-white sm:text-5xl lg:text-6xl">
             Ananthagirihills Amazing Camping
           </h1>
 

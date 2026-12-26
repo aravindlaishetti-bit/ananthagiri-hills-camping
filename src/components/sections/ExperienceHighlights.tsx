@@ -4,11 +4,26 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const photos = [
-  { src: "/images/gallery/campsite-moment-14.webp", alt: "Bonfire at the campsite", className: "col-span-2 row-span-2" },
-  { src: "/images/gallery/campsite-moment-12.webp", alt: "Rope activity at the campsite", className: "col-span-1 row-span-2" },
-  { src: "/images/gallery/campsite-moment-05.webp", alt: "Food served at the campsite", className: "col-span-1 row-span-1" },
-  { src: "/images/gallery/campsite-moment-17.webp", alt: "Nature at Ananthagiri Hills", className: "col-span-1 row-span-1" },
-  { src: "/images/gallery/campsite-moment-20.webp", alt: "Outdoor fun at the campsite", className: "col-span-2 row-span-1" },
+  {
+    src: "/images/camping-gallery/ananthagiri-hills-camping-moment-04.webp",
+    alt: "Lakeside camping at Ananthagirihills Amazing Camping",
+    className: "col-span-2 row-span-2",
+  },
+  {
+    src: "/images/camping-gallery/ananthagiri-hills-camping-moment-05.webp",
+    alt: "Nature surrounding the Ananthagiri Hills campsite",
+    className: "col-span-1 row-span-1",
+  },
+  {
+    src: "/images/camping-gallery/ananthagiri-hills-camping-moment-07.webp",
+    alt: "Lakeside surroundings at Ananthagirihills Amazing Camping",
+    className: "col-span-1 row-span-1",
+  },
+  {
+    src: "/images/camping-gallery/ananthagiri-hills-camping-moment-10.webp",
+    alt: "Guests enjoying a group camping stay at Ananthagiri Hills",
+    className: "col-span-3 row-span-1",
+  },
 ];
 
 export function ExperienceHighlights() {

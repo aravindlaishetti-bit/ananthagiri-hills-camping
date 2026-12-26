@@ -209,6 +209,57 @@
   .field:focus {
     border-color: var(--color-forest);
   }
+
+  /* Festive New Year 2027 offer label: subtle gold, white and red pulse. */
+  .new-year-offer-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.55rem 1.25rem;
+    border: 1px solid rgba(216, 195, 154, 0.72);
+    background: linear-gradient(135deg, rgba(23, 23, 23, 0.9) 0%, rgba(74, 20, 24, 0.72) 100%);
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+      0 10px 28px -14px rgba(216, 195, 154, 0.5);
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: clamp(0.62rem, 1.1vw, 0.74rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    animation: new-year-offer-pulse 3.4s ease-in-out infinite;
+  }
+
+  .new-year-offer-badge::before,
+  .new-year-offer-badge::after {
+    content: "";
+    width: 5px;
+    height: 5px;
+    flex: none;
+    transform: rotate(45deg);
+    background: #e7d2a8;
+    box-shadow: 0 0 8px rgba(198, 48, 54, 0.65);
+  }
+}
+
+@keyframes new-year-offer-pulse {
+  0%,
+  100% {
+    opacity: 0.92;
+    border-color: rgba(216, 195, 154, 0.65);
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+      0 8px 24px -14px rgba(216, 195, 154, 0.4);
+  }
+  50% {
+    opacity: 1;
+    border-color: rgba(247, 232, 202, 0.95);
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.16) inset,
+      0 0 22px -6px rgba(216, 195, 154, 0.55),
+      0 0 14px -4px rgba(190, 40, 45, 0.4);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -234,3 +285,119 @@
 
 
 
+
+/* Snowfall overlay (inspired by "Winter Is Coming" / CodePen wqfkl: pure CSS layered box-shadow particles) */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 60;
+  overflow: hidden;
+  contain: layout style paint;
+}
+
+.snowfall-layer {
+  position: absolute;
+  top: -1200px;
+  left: 0;
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  border-radius: 50%;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation-name: snowfall-fall, snowfall-sway;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+}
+
+.snowfall-layer::after {
+  content: "";
+  position: absolute;
+  top: 1200px;
+  left: 0;
+  width: inherit;
+  height: inherit;
+  border-radius: inherit;
+  background: transparent;
+  box-shadow: inherit;
+}
+
+.snowfall-layer--near {
+  width: 3px;
+  height: 3px;
+  opacity: 0.95;
+  filter: blur(0.2px);
+  box-shadow: 789px 1008px 0.6px 1.8px rgba(255,255,255,0.95),1190px 843px 0.6px 1.8px rgba(255,255,255,0.95),1238px 673px 0.6px 1.8px rgba(255,255,255,0.95),888px 725px 0.6px 1.8px rgba(255,255,255,0.95),1018px 414px 0.6px 1.8px rgba(255,255,255,0.95),436px 547px 0.6px 1.8px rgba(255,255,255,0.95),836px 50px 0.6px 1.8px rgba(255,255,255,0.95),861px 606px 0.6px 1.8px rgba(255,255,255,0.95),495px 1108px 0.6px 1.8px rgba(255,255,255,0.95),1092px 302px 0.6px 1.8px rgba(255,255,255,0.95),1194px 1010px 0.6px 1.8px rgba(255,255,255,0.95),1597px 300px 0.6px 1.8px rgba(255,255,255,0.95),343px 1095px 0.6px 1.8px rgba(255,255,255,0.95),1322px 109px 0.6px 1.8px rgba(255,255,255,0.95),402px 323px 0.6px 1.8px rgba(255,255,255,0.95),101px 372px 0.6px 1.8px rgba(255,255,255,0.95),1005px 976px 0.6px 1.8px rgba(255,255,255,0.95),694px 1165px 0.6px 1.8px rgba(255,255,255,0.95),1371px 1074px 0.6px 1.8px rgba(255,255,255,0.95),745px 200px 0.6px 1.8px rgba(255,255,255,0.95),711px 465px 0.6px 1.8px rgba(255,255,255,0.95),1048px 581px 0.6px 1.8px rgba(255,255,255,0.95);
+  animation-duration: 14s, 4s;
+  animation-delay: -2s, -1s;
+}
+
+.snowfall-layer--mid {
+  width: 2px;
+  height: 2px;
+  opacity: 0.8;
+  filter: blur(0.4px);
+  box-shadow: 61px 584px 0.9px 1.1px rgba(255,255,255,0.72),98px 190px 0.9px 1.1px rgba(255,255,255,0.72),1217px 610px 0.9px 1.1px rgba(255,255,255,0.72),800px 25px 0.9px 1.1px rgba(255,255,255,0.72),70px 947px 0.9px 1.1px rgba(255,255,255,0.72),498px 132px 0.9px 1.1px rgba(255,255,255,0.72),1001px 1100px 0.9px 1.1px rgba(255,255,255,0.72),1111px 621px 0.9px 1.1px rgba(255,255,255,0.72),1207px 747px 0.9px 1.1px rgba(255,255,255,0.72),1171px 416px 0.9px 1.1px rgba(255,255,255,0.72),765px 788px 0.9px 1.1px rgba(255,255,255,0.72),1380px 985px 0.9px 1.1px rgba(255,255,255,0.72),987px 458px 0.9px 1.1px rgba(255,255,255,0.72),1095px 1089px 0.9px 1.1px rgba(255,255,255,0.72),186px 214px 0.9px 1.1px rgba(255,255,255,0.72),1320px 172px 0.9px 1.1px rgba(255,255,255,0.72),362px 1172px 0.9px 1.1px rgba(255,255,255,0.72),607px 55px 0.9px 1.1px rgba(255,255,255,0.72),485px 603px 0.9px 1.1px rgba(255,255,255,0.72),798px 17px 0.9px 1.1px rgba(255,255,255,0.72),419px 263px 0.9px 1.1px rgba(255,255,255,0.72),532px 530px 0.9px 1.1px rgba(255,255,255,0.72),946px 1071px 0.9px 1.1px rgba(255,255,255,0.72),1395px 690px 0.9px 1.1px rgba(255,255,255,0.72),1050px 813px 0.9px 1.1px rgba(255,255,255,0.72),1406px 571px 0.9px 1.1px rgba(255,255,255,0.72),1054px 947px 0.9px 1.1px rgba(255,255,255,0.72),467px 1000px 0.9px 1.1px rgba(255,255,255,0.72),541px 1147px 0.9px 1.1px rgba(255,255,255,0.72),1428px 933px 0.9px 1.1px rgba(255,255,255,0.72);
+  animation-duration: 22s, 5.5s;
+  animation-delay: -8s, -2s;
+}
+
+.snowfall-layer--far {
+  width: 2px;
+  height: 2px;
+  opacity: 0.65;
+  filter: blur(0.8px);
+  box-shadow: 1359px 135px 1.2px 0.7px rgba(255,255,255,0.52),1142px 796px 1.2px 0.7px rgba(255,255,255,0.52),162px 416px 1.2px 0.7px rgba(255,255,255,0.52),414px 346px 1.2px 0.7px rgba(255,255,255,0.52),1224px 648px 1.2px 0.7px rgba(255,255,255,0.52),1194px 371px 1.2px 0.7px rgba(255,255,255,0.52),1062px 376px 1.2px 0.7px rgba(255,255,255,0.52),303px 1159px 1.2px 0.7px rgba(255,255,255,0.52),1447px 390px 1.2px 0.7px rgba(255,255,255,0.52),47px 873px 1.2px 0.7px rgba(255,255,255,0.52),205px 701px 1.2px 0.7px rgba(255,255,255,0.52),924px 251px 1.2px 0.7px rgba(255,255,255,0.52),922px 167px 1.2px 0.7px rgba(255,255,255,0.52),708px 962px 1.2px 0.7px rgba(255,255,255,0.52),1264px 334px 1.2px 0.7px rgba(255,255,255,0.52),1594px 153px 1.2px 0.7px rgba(255,255,255,0.52),47px 212px 1.2px 0.7px rgba(255,255,255,0.52),278px 826px 1.2px 0.7px rgba(255,255,255,0.52),1346px 699px 1.2px 0.7px rgba(255,255,255,0.52),1392px 464px 1.2px 0.7px rgba(255,255,255,0.52),10px 1054px 1.2px 0.7px rgba(255,255,255,0.52),938px 138px 1.2px 0.7px rgba(255,255,255,0.52),1373px 1017px 1.2px 0.7px rgba(255,255,255,0.52),849px 511px 1.2px 0.7px rgba(255,255,255,0.52),623px 185px 1.2px 0.7px rgba(255,255,255,0.52),901px 610px 1.2px 0.7px rgba(255,255,255,0.52),894px 540px 1.2px 0.7px rgba(255,255,255,0.52),1519px 24px 1.2px 0.7px rgba(255,255,255,0.52),232px 800px 1.2px 0.7px rgba(255,255,255,0.52),1209px 812px 1.2px 0.7px rgba(255,255,255,0.52),1251px 87px 1.2px 0.7px rgba(255,255,255,0.52),922px 524px 1.2px 0.7px rgba(255,255,255,0.52),984px 400px 1.2px 0.7px rgba(255,255,255,0.52),1212px 239px 1.2px 0.7px rgba(255,255,255,0.52),988px 815px 1.2px 0.7px rgba(255,255,255,0.52),463px 1087px 1.2px 0.7px rgba(255,255,255,0.52),711px 566px 1.2px 0.7px rgba(255,255,255,0.52),115px 842px 1.2px 0.7px rgba(255,255,255,0.52),1501px 594px 1.2px 0.7px rgba(255,255,255,0.52),269px 734px 1.2px 0.7px rgba(255,255,255,0.52);
+  animation-duration: 32s, 7s;
+  animation-delay: -14s, -3s;
+}
+
+@keyframes snowfall-fall {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 1200px, 0);
+  }
+}
+
+@keyframes snowfall-sway {
+  0% {
+    margin-left: 0;
+  }
+  25% {
+    margin-left: 18px;
+  }
+  50% {
+    margin-left: -10px;
+  }
+  75% {
+    margin-left: 14px;
+  }
+  100% {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .snowfall-layer--near {
+    animation-duration: 16s, 4.5s;
+  }
+  .snowfall-layer--mid {
+    animation-duration: 24s, 6s;
+  }
+  .snowfall-layer--far {
+    animation-duration: 34s, 7.5s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall,
+  .snowfall-layer {
+    animation: none !important;
+    display: none !important;
+  }
+}

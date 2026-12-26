@@ -21,7 +21,8 @@ export const business = {
     normalChild: 900,
     lakeViewAdult: 2000,
     lakeViewChild: 1200,
-    newYear: 2699,
+    newYear: 2499,
+    newYearHills: 2599,
   },
   announcement: {
     enabled: true,
@@ -34,7 +35,7 @@ export const business = {
     heading: "Welcome 2027 Under The Stars.",
     description:
       "Celebrate the New Year surrounded by nature, lakeside views, outdoor experiences, delicious food and unforgettable memories.",
-    price: 2699,
+    price: 2499,
     enquiryLabel: "Enquire for New Year camping",
   },
   social: {

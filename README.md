@@ -11,7 +11,7 @@ Premium, mobile-first camping and adventure website built with Next.js App Route
 - **Google Maps:** https://maps.app.goo.gl/G927UC3h7VuKYeAv8?g_st=iwb
 - **Normal Camping:** ₹1,600 per adult / ₹900 per child
 - **Lake View Camping:** ₹2,000 per adult / ₹1,200 per child
-- **New Year Lakeside Camping 2027:** ₹2,699 per person
+- **New Year Lakeside Camping 2027:** ₹2,499 per person
 - **Primary conversion:** direct WhatsApp enquiries. No backend or customer data storage.
 - **Designer credit:** Designed & Developed by [Aravind Laishetti](https://www.linkedin.com/in/aravind-laishetti-32491037a)
 
@@ -64,7 +64,7 @@ All repeatable business information is centralised in `src/data/`.
 
 ### Change a price
 
-Update the relevant `prices` fields (`normalAdult`, `normalChild`, `lakeViewAdult`, `lakeViewChild`, `newYear`) in `src/data/business.ts`, the matching `price` / `priceOptions` values in `src/data/packages.ts`, and the price answers in `src/data/faqs.ts`. The campaign price is `campaign.price` in `src/data/business.ts`.
+Update the relevant `prices` fields (`normalAdult`, `normalChild`, `lakeViewAdult`, `lakeViewChild`, `newYear`, `newYearHills`) in `src/data/business.ts`, the matching `price` / `priceOptions` values in `src/data/packages.ts`, and the price answers in `src/data/faqs.ts`. The campaign price is `campaign.price` in `src/data/business.ts`.
 
 ### Show or hide the New Year campaign
 

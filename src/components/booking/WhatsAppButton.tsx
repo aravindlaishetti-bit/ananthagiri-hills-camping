@@ -1,6 +1,5 @@
 "use client";
 
-import { business } from "@/data/business";
 import { whatsappLink } from "@/lib/whatsapp";
 
 export function WhatsAppButton() {

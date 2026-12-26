@@ -61,8 +61,9 @@ export function bookingWhatsappLink(enquiry: BookingEnquiry): string {
 
 export function packageWhatsappLink(packageId: PackageId): string {
   if (packageId === "new-year") {
+    const selected = getPackage("new-year");
     return whatsappLink(
-      "Hello Ananthagirihills Amazing Camping! I would like to enquire about New Year Lakeside Camping 2027 at ₹2,699 per person. Please share availability, food menu and booking details.",
+      `Hello Ananthagirihills Amazing Camping! I would like to enquire about ${selected.name} 2027 at ${formatInr(selected.price)} per person. Please share availability, food menu and booking details.`,
     );
   }
 

@@ -101,8 +101,9 @@ export interface ItineraryDay {
 
 export interface GalleryItem {
   id: string;
-  src: string;
-  alt: string;
+  /** Omitted for text-only cards that have no image. */
+  src?: string;
+  alt?: string;
   caption: string;
   category:
     | "Lakeview Camping"
@@ -112,8 +113,8 @@ export interface GalleryItem {
     | "Food"
     | "Bonfire"
     | "Guest Experiences" | "Camping Moments";
-  width: number;
-  height: number;
+  width?: number;
+  height?: number;
 }
 
 export interface VideoItem {

@@ -51,7 +51,7 @@ export function GalleryGrid() {
     };
   }, [activeIndex, close, next, previous]);
 
-  const active = activeIndex === null ? null : filtered[activeIndex];
+  const active = activeIndex === null ? null : filtered[activeIndex] ?? null;
 
   return (
     <>
@@ -85,31 +85,8 @@ export function GalleryGrid() {
       </div>
 
       <div className="mt-8 columns-1 gap-4 sm:columns-2 lg:columns-3 xl:columns-4">
-        {filtered.map((item, index) => (
-          <button
-            key={item.id}
-            type="button"
-            onClick={() => setActiveIndex(index)}
-            className="group mb-4 block w-full break-inside-avoid overflow-hidden border border-ink/10 bg-white text-left transition-shadow duration-300 hover:shadow-lg"
-            aria-label={`View larger image: ${item.caption}`}
-          >
-            <div className="relative w-full overflow-hidden bg-white">
-              <Image
-                src={item.src}
-                alt={item.alt}
-                width={item.width}
-                height={item.height}
-                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
-                className="block h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.035]"
-              />
-
-              <span className="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10" />
-
-              <span className="absolute bottom-3 right-3 grid h-9 w-9 place-items-center border border-ink/20 bg-white text-ink opacity-0 transition-all duration-300 group-hover:opacity-100">
-                <Expand className="h-4 w-4" aria-hidden="true" />
-              </span>
-            </div>
-
+        {filtered.map((item, index) => {
+          const caption = (
             <div className="flex min-h-12 items-center justify-between gap-3 px-3 py-3 sm:px-4">
               <p className="text-xs font-medium leading-relaxed text-ink sm:text-sm">
                 {item.caption}
@@ -118,11 +95,51 @@ export function GalleryGrid() {
                 {item.category}
               </span>
             </div>
-          </button>
-        ))}
+          );
+
+          if (!item.src) {
+            return (
+              <div
+                key={item.id}
+                className="mb-4 block w-full break-inside-avoid border border-ink/10 bg-white text-left"
+              >
+                {caption}
+              </div>
+            );
+          }
+
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setActiveIndex(index)}
+              className="group mb-4 block w-full break-inside-avoid overflow-hidden border border-ink/10 bg-white text-left transition-shadow duration-300 hover:shadow-lg"
+              aria-label={`View larger image: ${item.caption}`}
+            >
+              <div className="relative w-full overflow-hidden bg-white">
+                <Image
+                  src={item.src}
+                  alt={item.alt ?? ""}
+                  width={item.width}
+                  height={item.height}
+                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+                  className="block h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                />
+
+                <span className="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10" />
+
+                <span className="absolute bottom-3 right-3 grid h-9 w-9 place-items-center border border-ink/20 bg-white text-ink opacity-0 transition-all duration-300 group-hover:opacity-100">
+                  <Expand className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </div>
+
+              {caption}
+            </button>
+          );
+        })}
       </div>
 
-      {active ? (
+      {active?.src ? (
         <div
           className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-3 sm:p-8"
           role="dialog"
@@ -175,7 +192,7 @@ export function GalleryGrid() {
             <div className="flex max-h-[78vh] min-h-0 w-full items-center justify-center">
               <Image
                 src={active.src}
-                alt={active.alt}
+                alt={active.alt ?? ""}
                 width={active.width}
                 height={active.height}
                 sizes="100vw"

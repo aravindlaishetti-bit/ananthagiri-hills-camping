@@ -87,12 +87,8 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: "gallery-09",
-    src: "/images/gallery/campsite-moment-09.webp",
-    alt: "Group activity at Ananthagiri Hills",
     caption: "Group experiences",
     category: "Adventure",
-    width: 947,
-    height: 594,
   },
   {
     id: "gallery-10",

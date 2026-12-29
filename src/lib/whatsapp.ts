@@ -67,6 +67,10 @@ export function packageWhatsappLink(packageId: PackageId): string {
     );
   }
 
+  if (packageId === "new-year-grand") {
+    return "https://wa.me/916305519393?text=Hello%20Ananthagirihills%20Amazing%20Camping!%20I%20would%20like%20to%20enquire%20about%20New%20Year%20Ananthagiri%20Hills%20Package%20(%E2%82%B92%2C599%20per%20person).%20Please%20share%20availability%2C%20inclusions%20and%20booking%20details.";
+  }
+
   if (packageId === "budget") {
     return whatsappLink(
       "Hello Ananthagirihills Amazing Camping! I would like to enquire about Normal Camping. Adult: ₹1,600, Child: ₹900. Please share availability and booking details.",

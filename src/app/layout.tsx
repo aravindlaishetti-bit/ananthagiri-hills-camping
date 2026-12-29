@@ -1,4 +1,5 @@
-﻿import type { Metadata, Viewport } from "next";
+﻿import Script from "next/script";
+import type { Metadata, Viewport } from "next";
 import { Manrope, Playfair_Display } from "next/font/google";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Footer } from "@/components/layout/Footer";
@@ -78,6 +79,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </a>
         <AnnouncementBar />
         <Header />
+<Script src="https://www.googletagmanager.com/gtag/js?id=AW-18660502641" strategy="afterInteractive" />
+<Script id="google-ads-tag" strategy="afterInteractive">
+  {`
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18660502641');
+  `}
+</Script>
         <main id="main-content" className="pt-9">
           {children}
         </main>
@@ -88,6 +98,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+
 
 
 

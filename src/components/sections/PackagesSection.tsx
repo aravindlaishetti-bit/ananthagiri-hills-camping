@@ -132,13 +132,19 @@ function PackageDetailModal({
 
         <div className="grid gap-0 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="border-b border-[#171717]/10 p-4 sm:p-6 lg:border-b-0 lg:border-r">
-            <div className="relative aspect-[4/3] overflow-hidden bg-[#171717]/5">
+            <div className={`relative aspect-[4/3] overflow-hidden ${
+              item.id === "new-year" || item.id === "new-year-grand" ? "bg-[#EFE8DD]" : "bg-[#171717]/5"
+            }`}>
               <Image
                 src={activeImage.src}
                 alt={activeImage.alt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 60vw"
-                className="object-cover"
+                className={
+                  item.id === "new-year" || item.id === "new-year-grand"
+                    ? "object-contain object-center"
+                    : "object-cover"
+                }
                 priority
               />
               <div className="absolute left-4 top-4 flex flex-wrap gap-2">
@@ -350,6 +356,8 @@ function FeaturedNewYearCard({
   item: CampingPackage;
   onOpen: (item: CampingPackage) => void;
 }) {
+  const useContainImage = item.id === "new-year" || item.id === "new-year-grand";
+
   return (
     <Reveal className="xl:col-span-3">
       <article className="relative overflow-hidden border border-[#D8C39A]/50 bg-[linear-gradient(135deg,#FCF8F1_0%,#FFFFFF_38%,#F8F2E8_100%)] shadow-[0_18px_50px_-30px_rgba(23,23,23,0.35)]">
@@ -361,7 +369,9 @@ function FeaturedNewYearCard({
           <button
             type="button"
             onClick={() => onOpen(item)}
-            className="group relative min-h-[320px] overflow-hidden bg-[#171717]/5 text-left sm:min-h-[420px]"
+            className={`group relative min-h-[320px] overflow-hidden text-left sm:min-h-[420px] ${
+              useContainImage ? "bg-[#EFE8DD]" : "bg-[#171717]/5"
+            }`}
             aria-label={`Open ${item.name} details`}
           >
             <Image
@@ -370,7 +380,11 @@ function FeaturedNewYearCard({
               fill
               priority={false}
               sizes="(max-width: 1024px) 100vw, 55vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+              className={
+                useContainImage
+                  ? "object-contain object-center transition-transform duration-700 group-hover:scale-[1.01]"
+                  : "object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+              }
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent" />
             <div className="absolute left-4 top-4 flex flex-wrap gap-2 sm:left-6 sm:top-6">
@@ -479,13 +493,17 @@ function StandardPackageCard({
   index: number;
   onOpen: (item: CampingPackage) => void;
 }) {
+  const useContainImage = item.id === "new-year" || item.id === "new-year-grand";
+
   return (
     <Reveal delay={index * 0.08}>
       <article className="group flex h-full flex-col bg-white">
         <button
           type="button"
           onClick={() => onOpen(item)}
-          className="relative aspect-[16/10] overflow-hidden bg-[#171717]/5 text-left"
+          className={`relative aspect-[16/10] overflow-hidden text-left ${
+            useContainImage ? "bg-[#EFE8DD]" : "bg-[#171717]/5"
+          }`}
           aria-label={`Open ${item.name} details`}
         >
           <Image
@@ -493,7 +511,11 @@ function StandardPackageCard({
             alt={item.imageAlt}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            className={
+              useContainImage
+                ? "object-contain object-center transition-transform duration-700 group-hover:scale-[1.01]"
+                : "object-cover transition-transform duration-700 group-hover:scale-105"
+            }
           />
           {item.badge ? (
             <span className="absolute left-4 top-4 bg-white px-4 py-2 text-[9px] font-bold uppercase tracking-widest text-[#171717]">

@@ -1,7 +1,7 @@
 import type { CampingPackage, PackageId } from "@/types";
 
 const newYearGallery = [
-  { src: "/images/packages/new-year/new1.jpeg", alt: "New Year lakeside camping setup at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
+  { src: "/images/packages/new-year-lakeside-2027.jpeg", alt: "New Year lakeside camping at Ananthagirihills Amazing Camping", width: 864, height: 1152 },
   { src: "/images/packages/new-year/new2.jpeg", alt: "Lakeside camping ambience for New Year celebration at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
   { src: "/images/packages/new-year/new3.jpeg", alt: "New Year camping night atmosphere at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
   { src: "/images/packages/new-year/new4.jpeg", alt: "Guests enjoying the New Year camping experience at Ananthagirihills Amazing Camping", width: 1200, height: 900 },
@@ -17,10 +17,10 @@ export const campingPackages: CampingPackage[] = [
     priceLabel: "Per person",
     description:
       "Welcome 2027 with an unforgettable lakeside camping experience, surrounded by beautiful nature, exciting activities, delicious food and memorable moments.",
-    image: "/images/packages/new-year/new1.jpeg",
+    image: "/images/packages/new-year-lakeside-2027.jpeg",
     imageAlt: "New Year lakeside camping at Ananthagirihills Amazing Camping",
-    imageWidth: 1200,
-    imageHeight: 900,
+    imageWidth: 864,
+    imageHeight: 1152,
     duration: "3:00 PM – 11:00 AM",
     groupSize: "100 people",
     included: ["Tent stay", "New Year lakeside camping experience", "Dinner, breakfast & veg starters", "Activities & memorable moments"],
@@ -32,7 +32,7 @@ export const campingPackages: CampingPackage[] = [
     urgencyLabel: "Limited Slots – Only 100 Guests",
     featured: true,
     dateLabel: "New Year 2027",
-    experienceLabel: "Tent stay and New Year lakeside camping experience",
+    experienceLabel: "Tent stay & lakeside camping",
     childPriceNote: "Child pricing is available on enquiry (not listed for this package).",
     detailHighlights: [
       "Welcome 2027 by the Lake!",
@@ -42,7 +42,7 @@ export const campingPackages: CampingPackage[] = [
     gallery: [...newYearGallery],
     video: {
       src: "/videos/packages/newvid1.mp4",
-      poster: "/images/packages/new-year/new1.jpeg",
+      poster: "/images/packages/new-year-lakeside-2027.jpeg",
       title: "New Year Lakeside Camping 2027",
     },
     menuSections: [
@@ -87,10 +87,10 @@ export const campingPackages: CampingPackage[] = [
     priceLabel: "Per person",
     description:
       "Celebrate New Year with camping, bonfire, buffet meals and scenic hill views.",
-    image: "/images/camping/lakeview-nature.webp",
-    imageAlt: "Nature and camping at Ananthagiri Hills",
-    imageWidth: 1248,
-    imageHeight: 832,
+    image: "/images/packages/new-year-ananthagiri-2027.jpeg",
+    imageAlt: "New Year Ananthagiri Hills camping package at Ananthagiri Hills",
+    imageWidth: 864,
+    imageHeight: 1152,
     duration: "2:30 PM – 11:00 AM",
     groupSize: "100 people",
     included: ["Camping", "Bonfire", "Buffet meals"],
@@ -161,10 +161,10 @@ export const campingPackages: CampingPackage[] = [
     priceLabel: "Per person",
     description:
       "Enjoy a premium overnight camping experience amid the beautiful landscapes and forests of Ananthagiri Hills.",
-    image: "/images/camping/lakeview-nature.webp",
-    imageAlt: "Premium nature camping at Ananthagiri Hills",
-    imageWidth: 1248,
-    imageHeight: 832,
+    image: "/images/gallery/campsite-moment-19.webp",
+    imageAlt: "Premium tent camping stay at Ananthagiri Hills",
+    imageWidth: 1200,
+    imageHeight: 800,
     duration: "4:00 PM – 11:00 AM",
     groupSize: "Unlimited",
     included: ["Premium camping stay", "Nature-focused experience"],
